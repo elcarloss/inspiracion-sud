@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Política de Privacidad — Inspiración SUD</title>
+  <meta name="description" content="Política de privacidad de la aplicación móvil Inspiración SUD." />
+  <style>
+    :root {
+      --bg: #fafafa;
+      --fg: #1a1a1a;
+      --muted: #6b6b6b;
+      --accent: #1a73e8;
+      --card: #ffffff;
+      --border: #e5e5e5;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #121212;
+        --fg: #ececec;
+        --muted: #a0a0a0;
+        --accent: #8ab4f8;
+        --card: #1e1e1e;
+        --border: #2a2a2a;
+      }
+    }
+    * { box-sizing: border-box; }
+    html, body {
+      margin: 0;
+      padding: 0;
+      background: var(--bg);
+      color: var(--fg);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+    main {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 32px 20px 64px;
+    }
+    header {
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 16px;
+      margin-bottom: 32px;
+    }
+    h1 {
+      font-size: 28px;
+      margin: 0 0 8px 0;
+      letter-spacing: -0.5px;
+    }
+    .updated {
+      color: var(--muted);
+      font-size: 14px;
+      margin: 0;
+    }
+    h2 {
+      font-size: 20px;
+      margin: 36px 0 12px;
+      letter-spacing: -0.2px;
+    }
+    p, ul, ol {
+      font-size: 16px;
+      color: var(--fg);
+    }
+    ul, ol { padding-left: 24px; }
+    li { margin-bottom: 6px; }
+    a { color: var(--accent); }
+    .summary {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 16px 20px;
+      margin: 0 0 24px;
+    }
+    .summary p { margin: 0; }
+    code {
+      background: var(--card);
+      border: 1px solid var(--border);
+      padding: 1px 6px;
+      border-radius: 4px;
+      font-size: 14px;
+    }
+    footer {
+      margin-top: 48px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 13px;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Política de Privacidad — Inspiración SUD</h1>
+      <p class="updated">Última actualización: 13 de julio de 2026 · Vigente desde el lanzamiento v1.0.0</p>
+    </header>
+
+    <div class="summary">
+      <p><strong>Resumen rápido:</strong> Inspiración SUD no solicita nombre, correo ni ubicación. El único dato personal que se trata es el <em>Advertising ID</em> de Google para mostrar anuncios no personalizados a través de Google AdMob. Podés restablecerlo o desactivarlo en cualquier momento desde los ajustes de tu dispositivo.</p>
+    </div>
+
+    <h2>1. Quiénes somos</h2>
+    <p>Inspiración SUD (“la Aplicación”) es una aplicación móvil que muestra imágenes inspiradoras relacionadas con La Iglesia de Jesucristo de los Santos de los Últimos Días. El servicio es operado por un particular identificado en la ficha de Google Play del paquete <code>com.inspiracionsud.inspiracion_sud</code>.</p>
+
+    <h2>2. Datos que recopilamos</h2>
+    <p>La Aplicación está diseñada para funcionar con la menor cantidad de información personal posible. En concreto, recopilamos:</p>
+    <ul>
+      <li><strong>Contenido en caché local.</strong> Las imágenes y el catálogo de inspiraciones se descargan y se almacenan en el dispositivo (caché de Flutter y de SharedPreferences) para que la Aplicación funcione sin conexión. No salen del dispositivo.</li>
+      <li><strong>Preferencias del usuario.</strong> Lista local de IDs marcados como “favoritos”, tema (claro/oscuro/sistema), idioma y un contador interno de cuántas imágenes se abrieron. Se guardan sólo en el dispositivo.</li>
+      <li><strong>Identificadores publicitarios.</strong> Cuando se muestran anuncios, Google AdMob accede al <em>Advertising ID</em> del dispositivo y a datos técnicos mínimos (modelo de dispositivo, versión de Android, información de red) necesarios para entregar y medir los anuncios. La Aplicación no envía estos datos a ningún servidor propio.</li>
+    </ul>
+
+    <h2>3. Datos que NO recopilamos</h2>
+    <ul>
+      <li>No solicitamos nombre, correo electrónico, teléfono ni dirección.</li>
+      <li>No pedimos ni almacenamos fotos, contactos, micrófono ni ubicación.</li>
+      <li>No usamos los datos para perfil publicitario propio ni vendemos información a terceros.</li>
+    </ul>
+
+    <h2>4. Cómo se usan los datos</h2>
+    <p>Los datos anteriores se usan exclusivamente para:</p>
+    <ol>
+      <li>Mostrar el contenido de la Aplicación (imágenes y categorías).</li>
+      <li>Recordar las preferencias del usuario entre sesiones.</li>
+      <li>Solicitar y mostrar anuncios a través de Google AdMob.</li>
+    </ol>
+    <p>No se usan para elaborar perfiles de comportamiento, ni para tomar decisiones automatizadas sobre el usuario.</p>
+
+    <h2>5. Anuncios (Google AdMob)</h2>
+    <p>La Aplicación utiliza Google AdMob, un servicio de publicidad prestado por Google LLC. Google puede usar el <em>Advertising ID</em> del dispositivo y otra información técnica para mostrar y medir anuncios.</p>
+    <ul>
+      <li>Las solicitudes de anuncio se configuran con <code>tagForChildDirectedTreatment = false</code> y <code>tagForUnderAgeOfConsent = false</code>, por lo que Google asume usuarios no niños para fines publicitarios.</li>
+      <li>La Aplicación no utiliza remarketing ni listas de usuarios compartidos con otros productos.</li>
+      <li>Los anuncios son no personalizados por defecto; Google puede mostrar anuncios contextuales basados en la información del propio anuncio y la configuración regional del dispositivo.</li>
+    </ul>
+    <p>Para más información sobre cómo Google trata los datos en AdMob, consultá la <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Política de Privacidad de Google</a> y la <a href="https://support.google.com/admob/answer/9012901" target="_blank" rel="noopener">documentación de AdMob sobre privacidad</a>.</p>
+
+    <h2>6. Permisos del dispositivo</h2>
+    <p>La Aplicación sólo declara los permisos estrictamente necesarios para funcionar:</p>
+    <ul>
+      <li><code>INTERNET</code>: descargar el catálogo de imágenes desde el servidor autorizado y solicitar anuncios a AdMob.</li>
+      <li><code>ACCESS_NETWORK_STATE</code>: detectar si hay conectividad para mostrar mensajes apropiados al usuario.</li>
+    </ul>
+    <p>No se solicita permiso de almacenamiento, cámara, micrófono, contactos ni ubicación.</p>
+
+    <h2>7. Servicios con los que compartimos datos</h2>
+    <p>La Aplicación no comparte información con servidores propios. Los únicos terceros que reciben datos son:</p>
+    <ul>
+      <li><strong>trivialm.elnodo.cc</strong>: servidor que aloja el catálogo público de inspiraciones (sólo se descargan imágenes y metadatos del catálogo; no se envía información del usuario).</li>
+      <li><strong>Google AdMob</strong>: recibe los identificadores publicitarios estándar del dispositivo para servir anuncios.</li>
+    </ul>
+
+    <h2>8. Privacidad de menores</h2>
+    <p>La Aplicación está pensada para un público general y no está dirigida específicamente a menores de 13 años. No recopilamos intencionalmente datos de menores. Si sos padre/madre/tutor y considerás que un menor proporcionó datos a través de la Aplicación, contactanos para proceder a su eliminación.</p>
+
+    <h2>9. Tus controles</h2>
+    <ul>
+      <li><strong>Restablecer el Advertising ID o limitar la publicidad personalizada</strong>: en Android, <em>Ajustes &rarr; Google &rarr; Anuncios</em>.</li>
+      <li><strong>Borrar los datos de la Aplicación</strong>: <em>Ajustes &rarr; Aplicaciones &rarr; Inspiración SUD &rarr; Almacenamiento &rarr; Borrar datos</em>. Esto elimina favoritos, tema y caché local.</li>
+      <li><strong>Desinstalar la Aplicación</strong>: detiene la recopilación de datos por completo.</li>
+    </ul>
+
+    <h2>10. Seguridad</h2>
+    <p>Las comunicaciones con el servidor de contenido y con los servicios de Google AdMob se hacen exclusivamente sobre HTTPS/TLS. No almacenamos contraseñas ni credenciales en el dispositivo, y la Aplicación no utiliza bases de datos remotas que almacenen información personal del usuario.</p>
+
+    <h2>11. Transferencias internacionales</h2>
+    <p>El servidor de contenido (trivialm.elnodo.cc) está alojado detrás de Cloudflare y puede procesar solicitudes en distintos países. Google LLC, proveedor de AdMob, trata los datos conforme a su propia política de privacidad, que puede incluir transferencias internacionales. Al usar la Aplicación, el usuario entiende que sus datos pueden ser procesados fuera de su país de residencia.</p>
+
+    <h2>12. Cambios a esta política</h2>
+    <p>Si modificamos esta política, actualizaremos la fecha indicada al inicio de este documento y publicaremos la nueva versión en esta misma URL. Los cambios materiales (por ejemplo, agregar nuevos terceros que reciban datos) se comunicarán adicionalmente dentro de la Aplicación en una próxima actualización.</p>
+
+    <h2>13. Base legal del tratamiento</h2>
+    <p>El tratamiento de datos descrito se basa en el consentimiento del usuario (al instalar y usar la Aplicación) y en el interés legítimo de prestar el servicio y mantener la Aplicación operativa.</p>
+
+    <h2>14. Contacto</h2>
+    <p>Para preguntas sobre esta política, solicitudes de eliminación o cualquier consulta relativa a la privacidad:</p>
+    <ul>
+      <li>Correo: <a href="mailto:privacy@inspiracion-sud.example.com">privacy@inspiracion-sud.example.com</a></li>
+      <li>Ficha de la Aplicación en Google Play (botón “Contactar al desarrollador”).</li>
+    </ul>
+
+    <footer>
+      <p>Esta política se aplica exclusivamente a la aplicación <strong>Inspiración SUD</strong> y no cubre sitios web de terceros enlazados desde la Aplicación (por ejemplo, la política de privacidad de Google AdMob o la página de Google Play Store). Cada uno de esos servicios tiene su propia política, que recomendamos leer.</p>
+    </footer>
+  </main>
+</body>
+</html>

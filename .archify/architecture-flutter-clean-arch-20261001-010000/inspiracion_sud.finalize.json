@@ -1,0 +1,2891 @@
+{
+  "schemaVersion": 1,
+  "ok": false,
+  "command": "finalize",
+  "status": "fail",
+  "type": "architecture",
+  "quality": "showcase",
+  "startedAt": "2026-10-01T07:08:30.158Z",
+  "specification": {
+    "path": "/home/calarcon/projects/inspiracion_sud/.archify/architecture-flutter-clean-arch-20261001-010000/candidate.json",
+    "sha256": "2a4917048d64579f09c19fd06a6ebe6e5b6bb4972a712c8eb5d47bb8d5ad3d93",
+    "bytes": 13249
+  },
+  "artifact": {
+    "path": "/home/calarcon/projects/inspiracion_sud/.archify/architecture-flutter-clean-arch-20261001-010000/inspiracion_sud.html"
+  },
+  "stages": {
+    "validate": {
+      "status": "fail",
+      "exitCode": 1,
+      "durationMs": null,
+      "command": [
+        "/usr/bin/node",
+        "/home/calarcon/.agents/skills/archify/bin/archify.mjs",
+        "deliver",
+        "architecture",
+        "/home/calarcon/projects/inspiracion_sud/.archify/architecture-flutter-clean-arch-20261001-010000/candidate.json",
+        "/home/calarcon/projects/inspiracion_sud/.archify/architecture-flutter-clean-arch-20261001-010000/inspiracion_sud.html",
+        "--quality",
+        "showcase",
+        "--json"
+      ],
+      "receipt": {
+        "schemaVersion": 1,
+        "ok": false,
+        "command": "deliver",
+        "receiptId": "78fa2e12-0f79-4182-b2bb-31df8fd6a4d7",
+        "stage": "render",
+        "type": "architecture",
+        "input": "/home/calarcon/projects/inspiracion_sud/.archify/architecture-flutter-clean-arch-20261001-010000/candidate.json",
+        "output": "/home/calarcon/projects/inspiracion_sud/.archify/architecture-flutter-clean-arch-20261001-010000/inspiracion_sud.html",
+        "error": "Architecture layout validation failed:\n- [clean-flow/edge-through-node] architecture connections[28] id \"remote-api\" \"remote_ds\" -> \"api_client\" crosses component \"models\" (unrelated to this relationship) on segment 1 [905, 830] -> [905, 670] (2px clearance) — adjust fromSide/toSide, set route/via, or move the component.\n- [clean-flow/edge-through-node] architecture connections[28] id \"remote-api\" \"remote_ds\" -> \"api_client\" crosses component \"share_helper\" (unrelated to this relationship) on segment 2 [905, 670] -> [1590, 670] (2px clearance) — adjust fromSide/toSide, set route/via, or move the component.\n- [clean-flow/edge-through-node] architecture connections[28] id \"remote-api\" \"remote_ds\" -> \"api_client\" crosses component \"share_file_cache\" (unrelated to this relationship) on segment 2 [905, 670] -> [1590, 670] (2px clearance) — adjust fromSide/toSide, set route/via, or move the component.\n- [clean-flow/edge-through-node] architecture connections[28] id \"remote-api\" \"remote_ds\" -> \"api_client\" crosses component \"prefs\" (unrelated to this relationship) on segment 2 [905, 670] -> [1590, 670] (2px clearance) — adjust fromSide/toSide, set route/via, or move the component.\n- [clean-flow/edge-through-node] architecture connections[28] id \"remote-api\" \"remote_ds\" -> \"api_client\" crosses component \"local_ds\" (unrelated to this relationship) on segment 0 [220, 830] -> [905, 830] (2px clearance) — adjust fromSide/toSide, set route/via, or move the component.\n- [clean-flow/edge-through-node] architecture connections[28] id \"remote-api\" \"remote_ds\" -> \"api_client\" crosses component \"fav_ds\" (unrelated to this relationship) on segment 0 [220, 830] -> [905, 830] (2px clearance) — adjust fromSide/toSide, set route/via, or move the component.\n- [clean-flow/edge-through-node] architecture connections[28] id \"remote-api\" \"remote_ds\" -> \"api_client\" crosses component \"asset_ds\" (unrelated to this relationship) on segment 0 [220, 830] -> [905, 830] (2px clearance) — adjust fromSide/toSide, set route/via, or move the component.\n- [clean-flow/edge-through-node] architecture connections[30] id \"local-prefs\" \"local_ds\" -> \"prefs\" crosses component \"models\" (unrelated to this relationship) on segment 1 [900, 830] -> [900, 677] (2px clearance) — adjust fromSide/toSide, set route/via, or move the component.\n- [clean-flow/edge-through-node] architecture connections[30] id \"local-prefs\" \"local_ds\" -> \"prefs\" crosses component \"share_helper\" (unrelated to this relationship) on segment 2 [900, 677] -> [1370, 677] (2px clearance) — adjust fromSide/toSide, set route/via, or move the component.\n- [clean-flow/edge-through-node] architecture connections[30] id \"local-prefs\" \"local_ds\" -> \"prefs\" crosses component \"share_file_cache\" (unrelated to this relationship) on segment 2 [900, 677] -> [1370, 677] (2px clearance) — adjust fromSide/toSide, set route/via, or move the component.\n- [clean-flow/edge-through-node] architecture connections[30] id \"local-prefs\" \"local_ds\" -> \"prefs\" crosses component \"fav_ds\" (unrelated to this relationship) on segment 0 [430, 830] -> [900, 830] (2px clearance) — adjust fromSide/toSide, set route/via, or move the component.\n- [clean-flow/edge-through-node] architecture connections[30] id \"local-prefs\" \"local_ds\" -> \"prefs\" crosses component \"asset_ds\" (unrelated to this relationship) on segment 0 [430, 830] -> [900, 830] (2px clearance) — adjust fromSide/toSide, set route/via, or move the component.\n- [clean-flow/edge-through-node] architecture connections[35] id \"gallery-img\" \"gallery_page\" -> \"image_cache\" crosses component \"fullscreen_page\" (unrelated to this relationship) on segment 0 [630, 364] -> [1110, 364] (2px clearance) — adjust fromSide/toSide, set route/via, or move the component.\n- [clean-flow/edge-through-node] architecture connections[35] id \"gallery-img\" \"gallery_page\" -> \"image_cache\" crosses component \"favorites_page\" (unrelated to this relationship) on segment 0 [630, 364] -> [1110, 364] (2px clearance) — adjust fromSide/toSide, set route/via, or move the component.\n- [clean-flow/edge-through-node] architecture connections[35] id \"gallery-img\" \"gallery_page\" -> \"image_cache\" crosses component \"settings_page\" (unrelated to this relationship) on segment 0 [630, 364] -> [1110, 364] (2px clearance) — adjust fromSide/toSide, set route/via, or move the component.\n- [clean-flow/edge-through-node] architecture connections[35] id \"gallery-img\" \"gallery_page\" -> \"image_cache\" crosses component \"ad_manager\" (unrelated to this relationship) on segment 1 [1110, 364] -> [1110, 517] (2px clearance) — adjust fromSide/toSide, set route/via, or move the component.\n- [clean-flow/edge-through-node] architecture connections[35] id \"gallery-img\" \"gallery_page\" -> \"image_cache\" crosses component \"l10n\" (unrelated to this relationship) on segment 2 [1110, 517] -> [1590, 517] (2px clearance) — adjust fromSide/toSide, set route/via, or move the component.\n- [clean-flow/edge-through-node] architecture connections[35] id \"gallery-img\" \"gallery_page\" -> \"image_cache\" crosses component \"banner_widget\" (unrelated to this relationship) on segment 2 [1110, 517] -> [1590, 517] (2px clearance) — adjust fromSide/toSide, set route/via, or move the component.\n- [clean-flow/edge-through-node] architecture connections[40] id \"banner-page\" \"banner_widget\" -> \"gallery_page\" crosses component \"fullscreen_page\" (unrelated to this relationship) on segment 2 [1005, 350] -> [630, 350] (2px clearance) — adjust fromSide/toSide, set route/via, or move the component.\n- [clean-flow/edge-through-node] architecture connections[40] id \"banner-page\" \"banner_widget\" -> \"gallery_page\" crosses component \"favorites_page\" (unrelated to this relationship) on segment 1 [1005, 503] -> [1005, 350] (2px clearance) — adjust fromSide/toSide, set route/via, or move the component.\n- [clean-flow/edge-through-node] architecture connections[40] id \"banner-page\" \"banner_widget\" -> \"gallery_page\" crosses component \"ad_manager\" (unrelated to this relationship) on segment 0 [1380, 503] -> [1005, 503] (2px clearance) — adjust fromSide/toSide, set route/via, or move the component.\n- [clean-flow/edge-through-node] architecture connections[40] id \"banner-page\" \"banner_widget\" -> \"gallery_page\" crosses component \"l10n\" (unrelated to this relationship) on segment 0 [1380, 503] -> [1005, 503] (2px clearance) — adjust fromSide/toSide, set route/via, or move the component.\n- [composition/ambiguous-corridor] showcase architecture connections[27] id \"repo-asset\" \"repo_impl\" -> \"asset_ds\" shares a 24px corridor with connections[28] id \"remote-api\" \"remote_ds\" -> \"api_client\" at [656, 830] -> [680, 830] (segments 4 and 0; minimum 8px) — adjust route/via or fromSide/toSide so distinct connections do not visually merge.\n- [composition/ambiguous-corridor] showcase architecture connections[27] id \"repo-asset\" \"repo_impl\" -> \"asset_ds\" shares a 24px corridor with connections[30] id \"local-prefs\" \"local_ds\" -> \"prefs\" at [656, 830] -> [680, 830] (segments 4 and 0; minimum 8px) — adjust route/via or fromSide/toSide so distinct connections do not visually merge.\n- [composition/ambiguous-corridor] showcase architecture connections[28] id \"remote-api\" \"remote_ds\" -> \"api_client\" shares a 470px corridor with connections[30] id \"local-prefs\" \"local_ds\" -> \"prefs\" at [430, 830] -> [900, 830] (segments 0 and 0; minimum 8px) — adjust route/via or fromSide/toSide so distinct connections do not visually merge.\n- [composition/ambiguous-corridor] showcase architecture connections[30] id \"local-prefs\" \"local_ds\" -> \"prefs\" shares a 40px corridor with connections[45] id \"share-file\" \"share_helper\" -> \"share_file_cache\" at [1130, 677] -> [1170, 677] (segments 2 and 0; minimum 8px) — adjust route/via or fromSide/toSide so distinct connections do not visually merge.\n- [composition/ambiguous-corridor] showcase architecture connections[35] id \"gallery-img\" \"gallery_page\" -> \"image_cache\" shares a 24px corridor with connections[39] id \"ad-banner\" \"ad_manager\" -> \"banner_widget\" at [1140, 517] -> [1164, 517] (segments 2 and 0; minimum 8px) — adjust route/via or fromSide/toSide so distinct connections do not visually merge.\n- Label \"setupDependencies()\" has only 40px between \"bootstrap\" and \"di\"; it needs at least 118px to stay beside its route — increase that clear gap or place the connected nodes on another readable row, preserving the label.\n- Label \"resuelve singletons\" has only 40px between \"di\" and \"root_widget\"; it needs at least 118px to stay beside its route — increase that clear gap or place the connected nodes on another readable row, preserving the label.\n- Label \"home: _SplashGate\" has only 40px between \"root_widget\" and \"splash\"; it needs at least 108px to stay beside its route — increase that clear gap or place the connected nodes on another readable row, preserving the label.\n- Label \"datos listos\" has only 40px between \"splash\" and \"root_shell\"; it needs at least 84px to stay beside its route — increase that clear gap or place the connected nodes on another readable row, preserving the label.\n- Label \"tap imagen\" has only 40px between \"gallery_page\" and \"fullscreen_page\"; it needs at least 74px to stay beside its route — increase that clear gap or place the connected nodes on another readable row, preserving the label.\n- Label \"opera con\" has only 40px between \"usecases\" and \"domain\"; it needs at least 70px to stay beside its route — increase that clear gap or place the connected nodes on another readable row, preserving the label.\n- Label \"vía contrato\" has only 40px between \"usecases\" and \"repo_impl\"; it needs at least 84px to stay beside its route — increase that clear gap or place the connected nodes on another readable row, preserving the label.\n- [composition/label-route-clearance] showcase architecture label \"setupDependencies()\" on connections[1] id \"bootstrap-di\" \"bootstrap\" -> \"di\" label \"setupDependencies()\" is 0px from connections[3] id \"bootstrap-app\" \"bootstrap\" -> \"root_widget\" label \"runApp\" segment 0 [200, 196] -> [224, 196] (label rect [169, 190, 101, 14]; minimum 4px) — adjust labelAt, labelDx, labelDy, or labelSegment; otherwise adjust the other relationship route/via/channel.\n- [composition/label-route-clearance] showcase architecture label \"setupDependencies()\" on connections[1] id \"bootstrap-di\" \"bootstrap\" -> \"di\" label \"setupDependencies()\" is 0px from connections[11] id \"shell-search\" \"root_shell\" -> \"search_page\" label \"abrir\" segment 4 [203, 176] -> [203, 296] (label rect [169, 190, 101, 14]; minimum 4px) — adjust labelAt, labelDx, labelDy, or labelSegment; otherwise adjust the other relationship route/via/channel.\n- [composition/label-route-clearance] showcase architecture label \"resuelve singletons\" on connections[4] id \"di-app\" \"di\" -> \"root_widget\" label \"resuelve singletons\" is 0px from connections[3] id \"bootstrap-app\" \"bootstrap\" -> \"root_widget\" label \"runApp\" segment 3 [416, 177] -> [416, 203] (label rect [369, 197, 101, 14]; minimum 4px) — adjust labelAt, labelDx, labelDy, or labelSegment; otherwise adjust the other relationship route/via/channel.\n- [composition/label-route-clearance] showcase architecture label \"datos listos\" on connections[10] id \"splash-shell\" \"splash\" -> \"root_shell\" label \"datos listos\" is 0px from connections[13] id \"shell-gallery\" \"root_shell\" -> \"gallery_page\" label \"tab Galería\" segment 0 [870, 196] -> [846, 196] (label rect [816, 190, 68, 14]; minimum 4px) — adjust labelAt, labelDx, labelDy, or labelSegment; otherwise adjust the other relationship route/via/channel.\n- [composition/label-route-clearance] showcase architecture label \"opera con\" on connections[22] id \"uc-domain\" \"usecases\" -> \"domain\" label \"opera con\" is 0px from connections[24] id \"repo-remote\" \"repo_impl\" -> \"remote_ds\" label \"fetchAll\" segment 3 [223, 637] -> [223, 776] (label rect [213, 650, 53, 14]; minimum 4px) — adjust labelAt, labelDx, labelDy, or labelSegment; otherwise adjust the other relationship route/via/channel.\n- [composition/label-route-clearance] showcase architecture label \"opera con\" on connections[22] id \"uc-domain\" \"usecases\" -> \"domain\" label \"opera con\" is 0px from connections[32] id \"model-remote\" \"models\" -> \"remote_ds\" label \"fromJson\" segment 2 [244, 612] -> [244, 816] (label rect [213, 650, 53, 14]; minimum 4px) — adjust labelAt, labelDx, labelDy, or labelSegment; otherwise adjust the other relationship route/via/channel.\n- [composition/label-route-clearance] showcase architecture label \"vía contrato\" on connections[23] id \"uc-repo\" \"usecases\" -> \"repo_impl\" label \"vía contrato\" is 0px from connections[24] id \"repo-remote\" \"repo_impl\" -> \"remote_ds\" label \"fetchAll\" segment 0 [490, 656] -> [466, 656] (label rect [436, 650, 68, 14]; minimum 4px) — adjust labelAt, labelDx, labelDy, or labelSegment; otherwise adjust the other relationship route/via/channel.",
+        "diagnostics": [
+          {
+            "code": "clean-flow/edge-through-node",
+            "severity": "error",
+            "message": "[clean-flow/edge-through-node] architecture connections[28] id \"remote-api\" \"remote_ds\" -> \"api_client\" crosses component \"models\" (unrelated to this relationship) on segment 1 [905, 830] -> [905, 670] (2px clearance) — adjust fromSide/toSide, set route/via, or move the component.",
+            "subject": {
+              "diagramType": "architecture",
+              "collection": "connections",
+              "index": 28,
+              "id": "remote-api",
+              "from": "remote_ds",
+              "to": "api_client"
+            },
+            "evidence": {
+              "obstacleKind": "component",
+              "obstacleId": "models",
+              "segmentIndex": 1,
+              "from": [
+                905,
+                830
+              ],
+              "to": [
+                905,
+                670
+              ],
+              "clearancePx": 2
+            },
+            "supportedFixes": [
+              "adjust fromSide/toSide, set route/via, or move the component"
+            ]
+          },
+          {
+            "code": "clean-flow/edge-through-node",
+            "severity": "error",
+            "message": "[clean-flow/edge-through-node] architecture connections[28] id \"remote-api\" \"remote_ds\" -> \"api_client\" crosses component \"share_helper\" (unrelated to this relationship) on segment 2 [905, 670] -> [1590, 670] (2px clearance) — adjust fromSide/toSide, set route/via, or move the component.",
+            "subject": {
+              "diagramType": "architecture",
+              "collection": "connections",
+              "index": 28,
+              "id": "remote-api",
+              "from": "remote_ds",
+              "to": "api_client"
+            },
+            "evidence": {
+              "obstacleKind": "component",
+              "obstacleId": "share_helper",
+              "segmentIndex": 2,
+              "from": [
+                905,
+                670
+              ],
+              "to": [
+                1590,
+                670
+              ],
+              "clearancePx": 2
+            },
+            "supportedFixes": [
+              "adjust fromSide/toSide, set route/via, or move the component"
+            ]
+          },
+          {
+            "code": "clean-flow/edge-through-node",
+            "severity": "error",
+            "message": "[clean-flow/edge-through-node] architecture connections[28] id \"remote-api\" \"remote_ds\" -> \"api_client\" crosses component \"share_file_cache\" (unrelated to this relationship) on segment 2 [905, 670] -> [1590, 670] (2px clearance) — adjust fromSide/toSide, set route/via, or move the component.",
+            "subject": {
+              "diagramType": "architecture",
+              "collection": "connections",
+              "index": 28,
+              "id": "remote-api",
+              "from": "remote_ds",
+              "to": "api_client"
+            },
+            "evidence": {
+              "obstacleKind": "component",
+              "obstacleId": "share_file_cache",
+              "segmentIndex": 2,
+              "from": [
+                905,
+                670
+              ],
+              "to": [
+                1590,
+                670
+              ],
+              "clearancePx": 2
+            },
+            "supportedFixes": [
+              "adjust fromSide/toSide, set route/via, or move the component"
+            ]
+          },
+          {
+            "code": "clean-flow/edge-through-node",
+            "severity": "error",
+            "message": "[clean-flow/edge-through-node] architecture connections[28] id \"remote-api\" \"remote_ds\" -> \"api_client\" crosses component \"prefs\" (unrelated to this relationship) on segment 2 [905, 670] -> [1590, 670] (2px clearance) — adjust fromSide/toSide, set route/via, or move the component.",
+            "subject": {
+              "diagramType": "architecture",
+              "collection": "connections",
+              "index": 28,
+              "id": "remote-api",
+              "from": "remote_ds",
+              "to": "api_client"
+            },
+            "evidence": {
+              "obstacleKind": "component",
+              "obstacleId": "prefs",
+              "segmentIndex": 2,
+              "from": [
+                905,
+                670
+              ],
+              "to": [
+                1590,
+                670
+              ],
+              "clearancePx": 2
+            },
+            "supportedFixes": [
+              "adjust fromSide/toSide, set route/via, or move the component"
+            ]
+          },
+          {
+            "code": "clean-flow/edge-through-node",
+            "severity": "error",
+            "message": "[clean-flow/edge-through-node] architecture connections[28] id \"remote-api\" \"remote_ds\" -> \"api_client\" crosses component \"local_ds\" (unrelated to this relationship) on segment 0 [220, 830] -> [905, 830] (2px clearance) — adjust fromSide/toSide, set route/via, or move the component.",
+            "subject": {
+              "diagramType": "architecture",
+              "collection": "connections",
+              "index": 28,
+              "id": "remote-api",
+              "from": "remote_ds",
+              "to": "api_client"
+            },
+            "evidence": {
+              "obstacleKind": "component",
+              "obstacleId": "local_ds",
+              "segmentIndex": 0,
+              "from": [
+                220,
+                830
+              ],
+              "to": [
+                905,
+                830
+              ],
+              "clearancePx": 2
+            },
+            "supportedFixes": [
+              "adjust fromSide/toSide, set route/via, or move the component"
+            ]
+          },
+          {
+            "code": "clean-flow/edge-through-node",
+            "severity": "error",
+            "message": "[clean-flow/edge-through-node] architecture connections[28] id \"remote-api\" \"remote_ds\" -> \"api_client\" crosses component \"fav_ds\" (unrelated to this relationship) on segment 0 [220, 830] -> [905, 830] (2px clearance) — adjust fromSide/toSide, set route/via, or move the component.",
+            "subject": {
+              "diagramType": "architecture",
+              "collection": "connections",
+              "index": 28,
+              "id": "remote-api",
+              "from": "remote_ds",
+              "to": "api_client"
+            },
+            "evidence": {
+              "obstacleKind": "component",
+              "obstacleId": "fav_ds",
+              "segmentIndex": 0,
+              "from": [
+                220,
+                830
+              ],
+              "to": [
+                905,
+                830
+              ],
+              "clearancePx": 2
+            },
+            "supportedFixes": [
+              "adjust fromSide/toSide, set route/via, or move the component"
+            ]
+          },
+          {
+            "code": "clean-flow/edge-through-node",
+            "severity": "error",
+            "message": "[clean-flow/edge-through-node] architecture connections[28] id \"remote-api\" \"remote_ds\" -> \"api_client\" crosses component \"asset_ds\" (unrelated to this relationship) on segment 0 [220, 830] -> [905, 830] (2px clearance) — adjust fromSide/toSide, set route/via, or move the component.",
+            "subject": {
+              "diagramType": "architecture",
+              "collection": "connections",
+              "index": 28,
+              "id": "remote-api",
+              "from": "remote_ds",
+              "to": "api_client"
+            },
+            "evidence": {
+              "obstacleKind": "component",
+              "obstacleId": "asset_ds",
+              "segmentIndex": 0,
+              "from": [
+                220,
+                830
+              ],
+              "to": [
+                905,
+                830
+              ],
+              "clearancePx": 2
+            },
+            "supportedFixes": [
+              "adjust fromSide/toSide, set route/via, or move the component"
+            ]
+          },
+          {
+            "code": "clean-flow/edge-through-node",
+            "severity": "error",
+            "message": "[clean-flow/edge-through-node] architecture connections[30] id \"local-prefs\" \"local_ds\" -> \"prefs\" crosses component \"models\" (unrelated to this relationship) on segment 1 [900, 830] -> [900, 677] (2px clearance) — adjust fromSide/toSide, set route/via, or move the component.",
+            "subject": {
+              "diagramType": "architecture",
+              "collection": "connections",
+              "index": 30,
+              "id": "local-prefs",
+              "from": "local_ds",
+              "to": "prefs"
+            },
+            "evidence": {
+              "obstacleKind": "component",
+              "obstacleId": "models",
+              "segmentIndex": 1,
+              "from": [
+                900,
+                830
+              ],
+              "to": [
+                900,
+                677
+              ],
+              "clearancePx": 2
+            },
+            "supportedFixes": [
+              "adjust fromSide/toSide, set route/via, or move the component"
+            ]
+          },
+          {
+            "code": "clean-flow/edge-through-node",
+            "severity": "error",
+            "message": "[clean-flow/edge-through-node] architecture connections[30] id \"local-prefs\" \"local_ds\" -> \"prefs\" crosses component \"share_helper\" (unrelated to this relationship) on segment 2 [900, 677] -> [1370, 677] (2px clearance) — adjust fromSide/toSide, set route/via, or move the component.",
+            "subject": {
+              "diagramType": "architecture",
+              "collection": "connections",
+              "index": 30,
+              "id": "local-prefs",
+              "from": "local_ds",
+              "to": "prefs"
+            },
+            "evidence": {
+              "obstacleKind": "component",
+              "obstacleId": "share_helper",
+              "segmentIndex": 2,
+              "from": [
+                900,
+                677
+              ],
+              "to": [
+                1370,
+                677
+              ],
+              "clearancePx": 2
+            },
+            "supportedFixes": [
+              "adjust fromSide/toSide, set route/via, or move the component"
+            ]
+          },
+          {
+            "code": "clean-flow/edge-through-node",
+            "severity": "error",
+            "message": "[clean-flow/edge-through-node] architecture connections[30] id \"local-prefs\" \"local_ds\" -> \"prefs\" crosses component \"share_file_cache\" (unrelated to this relationship) on segment 2 [900, 677] -> [1370, 677] (2px clearance) — adjust fromSide/toSide, set route/via, or move the component.",
+            "subject": {
+              "diagramType": "architecture",
+              "collection": "connections",
+              "index": 30,
+              "id": "local-prefs",
+              "from": "local_ds",
+              "to": "prefs"
+            },
+            "evidence": {
+              "obstacleKind": "component",
+              "obstacleId": "share_file_cache",
+              "segmentIndex": 2,
+              "from": [
+                900,
+                677
+              ],
+              "to": [
+                1370,
+                677
+              ],
+              "clearancePx": 2
+            },
+            "supportedFixes": [
+              "adjust fromSide/toSide, set route/via, or move the component"
+            ]
+          },
+          {
+            "code": "clean-flow/edge-through-node",
+            "severity": "error",
+            "message": "[clean-flow/edge-through-node] architecture connections[30] id \"local-prefs\" \"local_ds\" -> \"prefs\" crosses component \"fav_ds\" (unrelated to this relationship) on segment 0 [430, 830] -> [900, 830] (2px clearance) — adjust fromSide/toSide, set route/via, or move the component.",
+            "subject": {
+              "diagramType": "architecture",
+              "collection": "connections",
+              "index": 30,
+              "id": "local-prefs",
+              "from": "local_ds",
+              "to": "prefs"
+            },
+            "evidence": {
+              "obstacleKind": "component",
+              "obstacleId": "fav_ds",
+              "segmentIndex": 0,
+              "from": [
+                430,
+                830
+              ],
+              "to": [
+                900,
+                830
+              ],
+              "clearancePx": 2
+            },
+            "supportedFixes": [
+              "adjust fromSide/toSide, set route/via, or move the component"
+            ]
+          },
+          {
+            "code": "clean-flow/edge-through-node",
+            "severity": "error",
+            "message": "[clean-flow/edge-through-node] architecture connections[30] id \"local-prefs\" \"local_ds\" -> \"prefs\" crosses component \"asset_ds\" (unrelated to this relationship) on segment 0 [430, 830] -> [900, 830] (2px clearance) — adjust fromSide/toSide, set route/via, or move the component.",
+            "subject": {
+              "diagramType": "architecture",
+              "collection": "connections",
+              "index": 30,
+              "id": "local-prefs",
+              "from": "local_ds",
+              "to": "prefs"
+            },
+            "evidence": {
+              "obstacleKind": "component",
+              "obstacleId": "asset_ds",
+              "segmentIndex": 0,
+              "from": [
+                430,
+                830
+              ],
+              "to": [
+                900,
+                830
+              ],
+              "clearancePx": 2
+            },
+            "supportedFixes": [
+              "adjust fromSide/toSide, set route/via, or move the component"
+            ]
+          },
+          {
+            "code": "clean-flow/edge-through-node",
+            "severity": "error",
+            "message": "[clean-flow/edge-through-node] architecture connections[35] id \"gallery-img\" \"gallery_page\" -> \"image_cache\" crosses component \"fullscreen_page\" (unrelated to this relationship) on segment 0 [630, 364] -> [1110, 364] (2px clearance) — adjust fromSide/toSide, set route/via, or move the component.",
+            "subject": {
+              "diagramType": "architecture",
+              "collection": "connections",
+              "index": 35,
+              "id": "gallery-img",
+              "from": "gallery_page",
+              "to": "image_cache"
+            },
+            "evidence": {
+              "obstacleKind": "component",
+              "obstacleId": "fullscreen_page",
+              "segmentIndex": 0,
+              "from": [
+                630,
+                364
+              ],
+              "to": [
+                1110,
+                364
+              ],
+              "clearancePx": 2
+            },
+            "supportedFixes": [
+              "adjust fromSide/toSide, set route/via, or move the component"
+            ]
+          },
+          {
+            "code": "clean-flow/edge-through-node",
+            "severity": "error",
+            "message": "[clean-flow/edge-through-node] architecture connections[35] id \"gallery-img\" \"gallery_page\" -> \"image_cache\" crosses component \"favorites_page\" (unrelated to this relationship) on segment 0 [630, 364] -> [1110, 364] (2px clearance) — adjust fromSide/toSide, set route/via, or move the component.",
+            "subject": {
+              "diagramType": "architecture",
+              "collection": "connections",
+              "index": 35,
+              "id": "gallery-img",
+              "from": "gallery_page",
+              "to": "image_cache"
+            },
+            "evidence": {
+              "obstacleKind": "component",
+              "obstacleId": "favorites_page",
+              "segmentIndex": 0,
+              "from": [
+                630,
+                364
+              ],
+              "to": [
+                1110,
+                364
+              ],
+              "clearancePx": 2
+            },
+            "supportedFixes": [
+              "adjust fromSide/toSide, set route/via, or move the component"
+            ]
+          },
+          {
+            "code": "clean-flow/edge-through-node",
+            "severity": "error",
+            "message": "[clean-flow/edge-through-node] architecture connections[35] id \"gallery-img\" \"gallery_page\" -> \"image_cache\" crosses component \"settings_page\" (unrelated to this relationship) on segment 0 [630, 364] -> [1110, 364] (2px clearance) — adjust fromSide/toSide, set route/via, or move the component.",
+            "subject": {
+              "diagramType": "architecture",
+              "collection": "connections",
+              "index": 35,
+              "id": "gallery-img",
+              "from": "gallery_page",
+              "to": "image_cache"
+            },
+            "evidence": {
+              "obstacleKind": "component",
+              "obstacleId": "settings_page",
+              "segmentIndex": 0,
+              "from": [
+                630,
+                364
+              ],
+              "to": [
+                1110,
+                364
+              ],
+              "clearancePx": 2
+            },
+            "supportedFixes": [
+              "adjust fromSide/toSide, set route/via, or move the component"
+            ]
+          },
+          {
+            "code": "clean-flow/edge-through-node",
+            "severity": "error",
+            "message": "[clean-flow/edge-through-node] architecture connections[35] id \"gallery-img\" \"gallery_page\" -> \"image_cache\" crosses component \"ad_manager\" (unrelated to this relationship) on segment 1 [1110, 364] -> [1110, 517] (2px clearance) — adjust fromSide/toSide, set route/via, or move the component.",
+            "subject": {
+              "diagramType": "architecture",
+              "collection": "connections",
+              "index": 35,
+              "id": "gallery-img",
+              "from": "gallery_page",
+              "to": "image_cache"
+            },
+            "evidence": {
+              "obstacleKind": "component",
+              "obstacleId": "ad_manager",
+              "segmentIndex": 1,
+              "from": [
+                1110,
+                364
+              ],
+              "to": [
+                1110,
+                517
+              ],
+              "clearancePx": 2
+            },
+            "supportedFixes": [
+              "adjust fromSide/toSide, set route/via, or move the component"
+            ]
+          },
+          {
+            "code": "clean-flow/edge-through-node",
+            "severity": "error",
+            "message": "[clean-flow/edge-through-node] architecture connections[35] id \"gallery-img\" \"gallery_page\" -> \"image_cache\" crosses component \"l10n\" (unrelated to this relationship) on segment 2 [1110, 517] -> [1590, 517] (2px clearance) — adjust fromSide/toSide, set route/via, or move the component.",
+            "subject": {
+              "diagramType": "architecture",
+              "collection": "connections",
+              "index": 35,
+              "id": "gallery-img",
+              "from": "gallery_page",
+              "to": "image_cache"
+            },
+            "evidence": {
+              "obstacleKind": "component",
+              "obstacleId": "l10n",
+              "segmentIndex": 2,
+              "from": [
+                1110,
+                517
+              ],
+              "to": [
+                1590,
+                517
+              ],
+              "clearancePx": 2
+            },
+            "supportedFixes": [
+              "adjust fromSide/toSide, set route/via, or move the component"
+            ]
+          },
+          {
+            "code": "clean-flow/edge-through-node",
+            "severity": "error",
+            "message": "[clean-flow/edge-through-node] architecture connections[35] id \"gallery-img\" \"gallery_page\" -> \"image_cache\" crosses component \"banner_widget\" (unrelated to this relationship) on segment 2 [1110, 517] -> [1590, 517] (2px clearance) — adjust fromSide/toSide, set route/via, or move the component.",
+            "subject": {
+              "diagramType": "architecture",
+              "collection": "connections",
+              "index": 35,
+              "id": "gallery-img",
+              "from": "gallery_page",
+              "to": "image_cache"
+            },
+            "evidence": {
+              "obstacleKind": "component",
+              "obstacleId": "banner_widget",
+              "segmentIndex": 2,
+              "from": [
+                1110,
+                517
+              ],
+              "to": [
+                1590,
+                517
+              ],
+              "clearancePx": 2
+            },
+            "supportedFixes": [
+              "adjust fromSide/toSide, set route/via, or move the component"
+            ]
+          },
+          {
+            "code": "clean-flow/edge-through-node",
+            "severity": "error",
+            "message": "[clean-flow/edge-through-node] architecture connections[40] id \"banner-page\" \"banner_widget\" -> \"gallery_page\" crosses component \"fullscreen_page\" (unrelated to this relationship) on segment 2 [1005, 350] -> [630, 350] (2px clearance) — adjust fromSide/toSide, set route/via, or move the component.",
+            "subject": {
+              "diagramType": "architecture",
+              "collection": "connections",
+              "index": 40,
+              "id": "banner-page",
+              "from": "banner_widget",
+              "to": "gallery_page"
+            },
+            "evidence": {
+              "obstacleKind": "component",
+              "obstacleId": "fullscreen_page",
+              "segmentIndex": 2,
+              "from": [
+                1005,
+                350
+              ],
+              "to": [
+                630,
+                350
+              ],
+              "clearancePx": 2
+            },
+            "supportedFixes": [
+              "adjust fromSide/toSide, set route/via, or move the component"
+            ]
+          },
+          {
+            "code": "clean-flow/edge-through-node",
+            "severity": "error",
+            "message": "[clean-flow/edge-through-node] architecture connections[40] id \"banner-page\" \"banner_widget\" -> \"gallery_page\" crosses component \"favorites_page\" (unrelated to this relationship) on segment 1 [1005, 503] -> [1005, 350] (2px clearance) — adjust fromSide/toSide, set route/via, or move the component.",
+            "subject": {
+              "diagramType": "architecture",
+              "collection": "connections",
+              "index": 40,
+              "id": "banner-page",
+              "from": "banner_widget",
+              "to": "gallery_page"
+            },
+            "evidence": {
+              "obstacleKind": "component",
+              "obstacleId": "favorites_page",
+              "segmentIndex": 1,
+              "from": [
+                1005,
+                503
+              ],
+              "to": [
+                1005,
+                350
+              ],
+              "clearancePx": 2
+            },
+            "supportedFixes": [
+              "adjust fromSide/toSide, set route/via, or move the component"
+            ]
+          },
+          {
+            "code": "clean-flow/edge-through-node",
+            "severity": "error",
+            "message": "[clean-flow/edge-through-node] architecture connections[40] id \"banner-page\" \"banner_widget\" -> \"gallery_page\" crosses component \"ad_manager\" (unrelated to this relationship) on segment 0 [1380, 503] -> [1005, 503] (2px clearance) — adjust fromSide/toSide, set route/via, or move the component.",
+            "subject": {
+              "diagramType": "architecture",
+              "collection": "connections",
+              "index": 40,
+              "id": "banner-page",
+              "from": "banner_widget",
+              "to": "gallery_page"
+            },
+            "evidence": {
+              "obstacleKind": "component",
+              "obstacleId": "ad_manager",
+              "segmentIndex": 0,
+              "from": [
+                1380,
+                503
+              ],
+              "to": [
+                1005,
+                503
+              ],
+              "clearancePx": 2
+            },
+            "supportedFixes": [
+              "adjust fromSide/toSide, set route/via, or move the component"
+            ]
+          },
+          {
+            "code": "clean-flow/edge-through-node",
+            "severity": "error",
+            "message": "[clean-flow/edge-through-node] architecture connections[40] id \"banner-page\" \"banner_widget\" -> \"gallery_page\" crosses component \"l10n\" (unrelated to this relationship) on segment 0 [1380, 503] -> [1005, 503] (2px clearance) — adjust fromSide/toSide, set route/via, or move the component.",
+            "subject": {
+              "diagramType": "architecture",
+              "collection": "connections",
+              "index": 40,
+              "id": "banner-page",
+              "from": "banner_widget",
+              "to": "gallery_page"
+            },
+            "evidence": {
+              "obstacleKind": "component",
+              "obstacleId": "l10n",
+              "segmentIndex": 0,
+              "from": [
+                1380,
+                503
+              ],
+              "to": [
+                1005,
+                503
+              ],
+              "clearancePx": 2
+            },
+            "supportedFixes": [
+              "adjust fromSide/toSide, set route/via, or move the component"
+            ]
+          },
+          {
+            "code": "composition/ambiguous-corridor",
+            "severity": "error",
+            "message": "[composition/ambiguous-corridor] showcase architecture connections[27] id \"repo-asset\" \"repo_impl\" -> \"asset_ds\" shares a 24px corridor with connections[28] id \"remote-api\" \"remote_ds\" -> \"api_client\" at [656, 830] -> [680, 830] (segments 4 and 0; minimum 8px) — adjust route/via or fromSide/toSide so distinct connections do not visually merge.",
+            "subject": {
+              "diagramType": "architecture",
+              "collection": "connections",
+              "index": 27,
+              "id": "repo-asset",
+              "from": "repo_impl",
+              "to": "asset_ds"
+            },
+            "evidence": {
+              "otherRelationship": {
+                "diagramType": "architecture",
+                "collection": "connections",
+                "index": 28,
+                "id": "remote-api",
+                "from": "remote_ds",
+                "to": "api_client"
+              },
+              "overlapLengthPx": 24,
+              "minimumPx": 8,
+              "from": [
+                656,
+                830
+              ],
+              "to": [
+                680,
+                830
+              ],
+              "segmentIndex": 4,
+              "otherSegmentIndex": 0
+            },
+            "supportedFixes": [
+              "adjust route/via or fromSide/toSide so distinct connections do not visually merge"
+            ]
+          },
+          {
+            "code": "composition/ambiguous-corridor",
+            "severity": "error",
+            "message": "[composition/ambiguous-corridor] showcase architecture connections[27] id \"repo-asset\" \"repo_impl\" -> \"asset_ds\" shares a 24px corridor with connections[30] id \"local-prefs\" \"local_ds\" -> \"prefs\" at [656, 830] -> [680, 830] (segments 4 and 0; minimum 8px) — adjust route/via or fromSide/toSide so distinct connections do not visually merge.",
+            "subject": {
+              "diagramType": "architecture",
+              "collection": "connections",
+              "index": 27,
+              "id": "repo-asset",
+              "from": "repo_impl",
+              "to": "asset_ds"
+            },
+            "evidence": {
+              "otherRelationship": {
+                "diagramType": "architecture",
+                "collection": "connections",
+                "index": 30,
+                "id": "local-prefs",
+                "from": "local_ds",
+                "to": "prefs"
+              },
+              "overlapLengthPx": 24,
+              "minimumPx": 8,
+              "from": [
+                656,
+                830
+              ],
+              "to": [
+                680,
+                830
+              ],
+              "segmentIndex": 4,
+              "otherSegmentIndex": 0
+            },
+            "supportedFixes": [
+              "adjust route/via or fromSide/toSide so distinct connections do not visually merge"
+            ]
+          },
+          {
+            "code": "composition/ambiguous-corridor",
+            "severity": "error",
+            "message": "[composition/ambiguous-corridor] showcase architecture connections[28] id \"remote-api\" \"remote_ds\" -> \"api_client\" shares a 470px corridor with connections[30] id \"local-prefs\" \"local_ds\" -> \"prefs\" at [430, 830] -> [900, 830] (segments 0 and 0; minimum 8px) — adjust route/via or fromSide/toSide so distinct connections do not visually merge.",
+            "subject": {
+              "diagramType": "architecture",
+              "collection": "connections",
+              "index": 28,
+              "id": "remote-api",
+              "from": "remote_ds",
+              "to": "api_client"
+            },
+            "evidence": {
+              "otherRelationship": {
+                "diagramType": "architecture",
+                "collection": "connections",
+                "index": 30,
+                "id": "local-prefs",
+                "from": "local_ds",
+                "to": "prefs"
+              },
+              "overlapLengthPx": 470,
+              "minimumPx": 8,
+              "from": [
+                430,
+                830
+              ],
+              "to": [
+                900,
+                830
+              ],
+              "segmentIndex": 0,
+              "otherSegmentIndex": 0
+            },
+            "supportedFixes": [
+              "adjust route/via or fromSide/toSide so distinct connections do not visually merge"
+            ]
+          },
+          {
+            "code": "composition/ambiguous-corridor",
+            "severity": "error",
+            "message": "[composition/ambiguous-corridor] showcase architecture connections[30] id \"local-prefs\" \"local_ds\" -> \"prefs\" shares a 40px corridor with connections[45] id \"share-file\" \"share_helper\" -> \"share_file_cache\" at [1130, 677] -> [1170, 677] (segments 2 and 0; minimum 8px) — adjust route/via or fromSide/toSide so distinct connections do not visually merge.",
+            "subject": {
+              "diagramType": "architecture",
+              "collection": "connections",
+              "index": 30,
+              "id": "local-prefs",
+              "from": "local_ds",
+              "to": "prefs"
+            },
+            "evidence": {
+              "otherRelationship": {
+                "diagramType": "architecture",
+                "collection": "connections",
+                "index": 45,
+                "id": "share-file",
+                "from": "share_helper",
+                "to": "share_file_cache"
+              },
+              "overlapLengthPx": 40,
+              "minimumPx": 8,
+              "from": [
+                1130,
+                677
+              ],
+              "to": [
+                1170,
+                677
+              ],
+              "segmentIndex": 2,
+              "otherSegmentIndex": 0
+            },
+            "supportedFixes": [
+              "adjust route/via or fromSide/toSide so distinct connections do not visually merge"
+            ]
+          },
+          {
+            "code": "composition/ambiguous-corridor",
+            "severity": "error",
+            "message": "[composition/ambiguous-corridor] showcase architecture connections[35] id \"gallery-img\" \"gallery_page\" -> \"image_cache\" shares a 24px corridor with connections[39] id \"ad-banner\" \"ad_manager\" -> \"banner_widget\" at [1140, 517] -> [1164, 517] (segments 2 and 0; minimum 8px) — adjust route/via or fromSide/toSide so distinct connections do not visually merge.",
+            "subject": {
+              "diagramType": "architecture",
+              "collection": "connections",
+              "index": 35,
+              "id": "gallery-img",
+              "from": "gallery_page",
+              "to": "image_cache"
+            },
+            "evidence": {
+              "otherRelationship": {
+                "diagramType": "architecture",
+                "collection": "connections",
+                "index": 39,
+                "id": "ad-banner",
+                "from": "ad_manager",
+                "to": "banner_widget"
+              },
+              "overlapLengthPx": 24,
+              "minimumPx": 8,
+              "from": [
+                1140,
+                517
+              ],
+              "to": [
+                1164,
+                517
+              ],
+              "segmentIndex": 2,
+              "otherSegmentIndex": 0
+            },
+            "supportedFixes": [
+              "adjust route/via or fromSide/toSide so distinct connections do not visually merge"
+            ]
+          },
+          {
+            "code": "composition/label-route-clearance",
+            "severity": "error",
+            "message": "[composition/label-route-clearance] showcase architecture label \"setupDependencies()\" on connections[1] id \"bootstrap-di\" \"bootstrap\" -> \"di\" label \"setupDependencies()\" is 0px from connections[3] id \"bootstrap-app\" \"bootstrap\" -> \"root_widget\" label \"runApp\" segment 0 [200, 196] -> [224, 196] (label rect [169, 190, 101, 14]; minimum 4px) — adjust labelAt, labelDx, labelDy, or labelSegment; otherwise adjust the other relationship route/via/channel.",
+            "subject": {
+              "diagramType": "architecture",
+              "collection": "connections",
+              "index": 1,
+              "id": "bootstrap-di",
+              "from": "bootstrap",
+              "to": "di"
+            },
+            "evidence": {
+              "label": "setupDependencies()",
+              "otherRelationship": {
+                "diagramType": "architecture",
+                "collection": "connections",
+                "index": 3,
+                "id": "bootstrap-app",
+                "from": "bootstrap",
+                "to": "root_widget"
+              },
+              "segmentIndex": 0,
+              "clearancePx": 0,
+              "minimumPx": 4,
+              "labelRect": {
+                "relation": {
+                  "id": "bootstrap-di",
+                  "from": "bootstrap",
+                  "to": "di",
+                  "label": "setupDependencies()"
+                },
+                "relationIndex": 1,
+                "label": "setupDependencies()",
+                "x": 169.4,
+                "y": 190,
+                "width": 101.2,
+                "height": 14,
+                "lx": 220,
+                "ly": 200
+              },
+              "from": [
+                200,
+                196
+              ],
+              "to": [
+                224,
+                196
+              ]
+            },
+            "supportedFixes": [
+              "adjust labelAt, labelDx, labelDy, or labelSegment; otherwise adjust the other relationship route/via/channel"
+            ]
+          },
+          {
+            "code": "composition/label-route-clearance",
+            "severity": "error",
+            "message": "[composition/label-route-clearance] showcase architecture label \"setupDependencies()\" on connections[1] id \"bootstrap-di\" \"bootstrap\" -> \"di\" label \"setupDependencies()\" is 0px from connections[11] id \"shell-search\" \"root_shell\" -> \"search_page\" label \"abrir\" segment 4 [203, 176] -> [203, 296] (label rect [169, 190, 101, 14]; minimum 4px) — adjust labelAt, labelDx, labelDy, or labelSegment; otherwise adjust the other relationship route/via/channel.",
+            "subject": {
+              "diagramType": "architecture",
+              "collection": "connections",
+              "index": 1,
+              "id": "bootstrap-di",
+              "from": "bootstrap",
+              "to": "di"
+            },
+            "evidence": {
+              "label": "setupDependencies()",
+              "otherRelationship": {
+                "diagramType": "architecture",
+                "collection": "connections",
+                "index": 11,
+                "id": "shell-search",
+                "from": "root_shell",
+                "to": "search_page"
+              },
+              "segmentIndex": 4,
+              "clearancePx": 0,
+              "minimumPx": 4,
+              "labelRect": {
+                "relation": {
+                  "id": "bootstrap-di",
+                  "from": "bootstrap",
+                  "to": "di",
+                  "label": "setupDependencies()"
+                },
+                "relationIndex": 1,
+                "label": "setupDependencies()",
+                "x": 169.4,
+                "y": 190,
+                "width": 101.2,
+                "height": 14,
+                "lx": 220,
+                "ly": 200
+              },
+              "from": [
+                203,
+                176
+              ],
+              "to": [
+                203,
+                296
+              ]
+            },
+            "supportedFixes": [
+              "adjust labelAt, labelDx, labelDy, or labelSegment; otherwise adjust the other relationship route/via/channel"
+            ]
+          },
+          {
+            "code": "composition/label-route-clearance",
+            "severity": "error",
+            "message": "[composition/label-route-clearance] showcase architecture label \"resuelve singletons\" on connections[4] id \"di-app\" \"di\" -> \"root_widget\" label \"resuelve singletons\" is 0px from connections[3] id \"bootstrap-app\" \"bootstrap\" -> \"root_widget\" label \"runApp\" segment 3 [416, 177] -> [416, 203] (label rect [369, 197, 101, 14]; minimum 4px) — adjust labelAt, labelDx, labelDy, or labelSegment; otherwise adjust the other relationship route/via/channel.",
+            "subject": {
+              "diagramType": "architecture",
+              "collection": "connections",
+              "index": 4,
+              "id": "di-app",
+              "from": "di",
+              "to": "root_widget"
+            },
+            "evidence": {
+              "label": "resuelve singletons",
+              "otherRelationship": {
+                "diagramType": "architecture",
+                "collection": "connections",
+                "index": 3,
+                "id": "bootstrap-app",
+                "from": "bootstrap",
+                "to": "root_widget"
+              },
+              "segmentIndex": 3,
+              "clearancePx": 0,
+              "minimumPx": 4,
+              "labelRect": {
+                "relation": {
+                  "id": "di-app",
+                  "from": "di",
+                  "to": "root_widget",
+                  "label": "resuelve singletons"
+                },
+                "relationIndex": 4,
+                "label": "resuelve singletons",
+                "x": 369.4,
+                "y": 197,
+                "width": 101.2,
+                "height": 14,
+                "lx": 420,
+                "ly": 207
+              },
+              "from": [
+                416,
+                177
+              ],
+              "to": [
+                416,
+                203
+              ]
+            },
+            "supportedFixes": [
+              "adjust labelAt, labelDx, labelDy, or labelSegment; otherwise adjust the other relationship route/via/channel"
+            ]
+          },
+          {
+            "code": "composition/label-route-clearance",
+            "severity": "error",
+            "message": "[composition/label-route-clearance] showcase architecture label \"datos listos\" on connections[10] id \"splash-shell\" \"splash\" -> \"root_shell\" label \"datos listos\" is 0px from connections[13] id \"shell-gallery\" \"root_shell\" -> \"gallery_page\" label \"tab Galería\" segment 0 [870, 196] -> [846, 196] (label rect [816, 190, 68, 14]; minimum 4px) — adjust labelAt, labelDx, labelDy, or labelSegment; otherwise adjust the other relationship route/via/channel.",
+            "subject": {
+              "diagramType": "architecture",
+              "collection": "connections",
+              "index": 10,
+              "id": "splash-shell",
+              "from": "splash",
+              "to": "root_shell"
+            },
+            "evidence": {
+              "label": "datos listos",
+              "otherRelationship": {
+                "diagramType": "architecture",
+                "collection": "connections",
+                "index": 13,
+                "id": "shell-gallery",
+                "from": "root_shell",
+                "to": "gallery_page"
+              },
+              "segmentIndex": 0,
+              "clearancePx": 0,
+              "minimumPx": 4,
+              "labelRect": {
+                "relation": {
+                  "id": "splash-shell",
+                  "from": "splash",
+                  "to": "root_shell",
+                  "label": "datos listos"
+                },
+                "relationIndex": 10,
+                "label": "datos listos",
+                "x": 816.2,
+                "y": 190,
+                "width": 67.6,
+                "height": 14,
+                "lx": 850,
+                "ly": 200
+              },
+              "from": [
+                870,
+                196
+              ],
+              "to": [
+                846,
+                196
+              ]
+            },
+            "supportedFixes": [
+              "adjust labelAt, labelDx, labelDy, or labelSegment; otherwise adjust the other relationship route/via/channel"
+            ]
+          },
+          {
+            "code": "composition/label-route-clearance",
+            "severity": "error",
+            "message": "[composition/label-route-clearance] showcase architecture label \"opera con\" on connections[22] id \"uc-domain\" \"usecases\" -> \"domain\" label \"opera con\" is 0px from connections[24] id \"repo-remote\" \"repo_impl\" -> \"remote_ds\" label \"fetchAll\" segment 3 [223, 637] -> [223, 776] (label rect [213, 650, 53, 14]; minimum 4px) — adjust labelAt, labelDx, labelDy, or labelSegment; otherwise adjust the other relationship route/via/channel.",
+            "subject": {
+              "diagramType": "architecture",
+              "collection": "connections",
+              "index": 22,
+              "id": "uc-domain",
+              "from": "usecases",
+              "to": "domain"
+            },
+            "evidence": {
+              "label": "opera con",
+              "otherRelationship": {
+                "diagramType": "architecture",
+                "collection": "connections",
+                "index": 24,
+                "id": "repo-remote",
+                "from": "repo_impl",
+                "to": "remote_ds"
+              },
+              "segmentIndex": 3,
+              "clearancePx": 0,
+              "minimumPx": 4,
+              "labelRect": {
+                "relation": {
+                  "id": "uc-domain",
+                  "from": "usecases",
+                  "to": "domain",
+                  "label": "opera con"
+                },
+                "relationIndex": 22,
+                "label": "opera con",
+                "x": 213.4,
+                "y": 650,
+                "width": 53.199999999999996,
+                "height": 14,
+                "lx": 240,
+                "ly": 660
+              },
+              "from": [
+                223,
+                637
+              ],
+              "to": [
+                223,
+                776
+              ]
+            },
+            "supportedFixes": [
+              "adjust labelAt, labelDx, labelDy, or labelSegment; otherwise adjust the other relationship route/via/channel"
+            ]
+          },
+          {
+            "code": "composition/label-route-clearance",
+            "severity": "error",
+            "message": "[composition/label-route-clearance] showcase architecture label \"opera con\" on connections[22] id \"uc-domain\" \"usecases\" -> \"domain\" label \"opera con\" is 0px from connections[32] id \"model-remote\" \"models\" -> \"remote_ds\" label \"fromJson\" segment 2 [244, 612] -> [244, 816] (label rect [213, 650, 53, 14]; minimum 4px) — adjust labelAt, labelDx, labelDy, or labelSegment; otherwise adjust the other relationship route/via/channel.",
+            "subject": {
+              "diagramType": "architecture",
+              "collection": "connections",
+              "index": 22,
+              "id": "uc-domain",
+              "from": "usecases",
+              "to": "domain"
+            },
+            "evidence": {
+              "label": "opera con",
+              "otherRelationship": {
+                "diagramType": "architecture",
+                "collection": "connections",
+                "index": 32,
+                "id": "model-remote",
+                "from": "models",
+                "to": "remote_ds"
+              },
+              "segmentIndex": 2,
+              "clearancePx": 0,
+              "minimumPx": 4,
+              "labelRect": {
+                "relation": {
+                  "id": "uc-domain",
+                  "from": "usecases",
+                  "to": "domain",
+                  "label": "opera con"
+                },
+                "relationIndex": 22,
+                "label": "opera con",
+                "x": 213.4,
+                "y": 650,
+                "width": 53.199999999999996,
+                "height": 14,
+                "lx": 240,
+                "ly": 660
+              },
+              "from": [
+                244,
+                612
+              ],
+              "to": [
+                244,
+                816
+              ]
+            },
+            "supportedFixes": [
+              "adjust labelAt, labelDx, labelDy, or labelSegment; otherwise adjust the other relationship route/via/channel"
+            ]
+          },
+          {
+            "code": "composition/label-route-clearance",
+            "severity": "error",
+            "message": "[composition/label-route-clearance] showcase architecture label \"vía contrato\" on connections[23] id \"uc-repo\" \"usecases\" -> \"repo_impl\" label \"vía contrato\" is 0px from connections[24] id \"repo-remote\" \"repo_impl\" -> \"remote_ds\" label \"fetchAll\" segment 0 [490, 656] -> [466, 656] (label rect [436, 650, 68, 14]; minimum 4px) — adjust labelAt, labelDx, labelDy, or labelSegment; otherwise adjust the other relationship route/via/channel.",
+            "subject": {
+              "diagramType": "architecture",
+              "collection": "connections",
+              "index": 23,
+              "id": "uc-repo",
+              "from": "usecases",
+              "to": "repo_impl"
+            },
+            "evidence": {
+              "label": "vía contrato",
+              "otherRelationship": {
+                "diagramType": "architecture",
+                "collection": "connections",
+                "index": 24,
+                "id": "repo-remote",
+                "from": "repo_impl",
+                "to": "remote_ds"
+              },
+              "segmentIndex": 0,
+              "clearancePx": 0,
+              "minimumPx": 4,
+              "labelRect": {
+                "relation": {
+                  "id": "uc-repo",
+                  "from": "usecases",
+                  "to": "repo_impl",
+                  "label": "vía contrato"
+                },
+                "relationIndex": 23,
+                "label": "vía contrato",
+                "x": 436.2,
+                "y": 650,
+                "width": 67.6,
+                "height": 14,
+                "lx": 470,
+                "ly": 660
+              },
+              "from": [
+                490,
+                656
+              ],
+              "to": [
+                466,
+                656
+              ]
+            },
+            "supportedFixes": [
+              "adjust labelAt, labelDx, labelDy, or labelSegment; otherwise adjust the other relationship route/via/channel"
+            ]
+          },
+          {
+            "code": "composition/label-gap",
+            "severity": "error",
+            "message": "Label \"setupDependencies()\" has only 40px between \"bootstrap\" and \"di\"; it needs at least 118px to stay beside its route — increase that clear gap or place the connected nodes on another readable row, preserving the label.",
+            "subject": {
+              "diagramType": "architecture",
+              "collection": "connections",
+              "id": "bootstrap-di",
+              "from": "bootstrap",
+              "to": "di"
+            },
+            "evidence": {
+              "clearGapPx": 40,
+              "minimumGapPx": 118,
+              "labelWidthPx": 101.2,
+              "obstacles": [
+                "bootstrap",
+                "di"
+              ]
+            },
+            "supportedFixes": [
+              "increase the clear gap between the connected nodes to at least 118px",
+              "reposition the connected nodes together while preserving the full relationship label"
+            ]
+          },
+          {
+            "code": "composition/label-gap",
+            "severity": "error",
+            "message": "Label \"resuelve singletons\" has only 40px between \"di\" and \"root_widget\"; it needs at least 118px to stay beside its route — increase that clear gap or place the connected nodes on another readable row, preserving the label.",
+            "subject": {
+              "diagramType": "architecture",
+              "collection": "connections",
+              "id": "di-app",
+              "from": "di",
+              "to": "root_widget"
+            },
+            "evidence": {
+              "clearGapPx": 40,
+              "minimumGapPx": 118,
+              "labelWidthPx": 101.2,
+              "obstacles": [
+                "di",
+                "root_widget"
+              ]
+            },
+            "supportedFixes": [
+              "increase the clear gap between the connected nodes to at least 118px",
+              "reposition the connected nodes together while preserving the full relationship label"
+            ]
+          },
+          {
+            "code": "composition/label-gap",
+            "severity": "error",
+            "message": "Label \"home: _SplashGate\" has only 40px between \"root_widget\" and \"splash\"; it needs at least 108px to stay beside its route — increase that clear gap or place the connected nodes on another readable row, preserving the label.",
+            "subject": {
+              "diagramType": "architecture",
+              "collection": "connections",
+              "id": "app-splash",
+              "from": "root_widget",
+              "to": "splash"
+            },
+            "evidence": {
+              "clearGapPx": 40,
+              "minimumGapPx": 108,
+              "labelWidthPx": 91.6,
+              "obstacles": [
+                "root_widget",
+                "splash"
+              ]
+            },
+            "supportedFixes": [
+              "increase the clear gap between the connected nodes to at least 108px",
+              "reposition the connected nodes together while preserving the full relationship label"
+            ]
+          },
+          {
+            "code": "composition/label-gap",
+            "severity": "error",
+            "message": "Label \"datos listos\" has only 40px between \"splash\" and \"root_shell\"; it needs at least 84px to stay beside its route — increase that clear gap or place the connected nodes on another readable row, preserving the label.",
+            "subject": {
+              "diagramType": "architecture",
+              "collection": "connections",
+              "id": "splash-shell",
+              "from": "splash",
+              "to": "root_shell"
+            },
+            "evidence": {
+              "clearGapPx": 40,
+              "minimumGapPx": 84,
+              "labelWidthPx": 67.6,
+              "obstacles": [
+                "splash",
+                "root_shell"
+              ]
+            },
+            "supportedFixes": [
+              "increase the clear gap between the connected nodes to at least 84px",
+              "reposition the connected nodes together while preserving the full relationship label"
+            ]
+          },
+          {
+            "code": "composition/label-gap",
+            "severity": "error",
+            "message": "Label \"tap imagen\" has only 40px between \"gallery_page\" and \"fullscreen_page\"; it needs at least 74px to stay beside its route — increase that clear gap or place the connected nodes on another readable row, preserving the label.",
+            "subject": {
+              "diagramType": "architecture",
+              "collection": "connections",
+              "id": "gallery-full",
+              "from": "gallery_page",
+              "to": "fullscreen_page"
+            },
+            "evidence": {
+              "clearGapPx": 40,
+              "minimumGapPx": 74,
+              "labelWidthPx": 58,
+              "obstacles": [
+                "gallery_page",
+                "fullscreen_page"
+              ]
+            },
+            "supportedFixes": [
+              "increase the clear gap between the connected nodes to at least 74px",
+              "reposition the connected nodes together while preserving the full relationship label"
+            ]
+          },
+          {
+            "code": "composition/label-gap",
+            "severity": "error",
+            "message": "Label \"opera con\" has only 40px between \"usecases\" and \"domain\"; it needs at least 70px to stay beside its route — increase that clear gap or place the connected nodes on another readable row, preserving the label.",
+            "subject": {
+              "diagramType": "architecture",
+              "collection": "connections",
+              "id": "uc-domain",
+              "from": "usecases",
+              "to": "domain"
+            },
+            "evidence": {
+              "clearGapPx": 40,
+              "minimumGapPx": 70,
+              "labelWidthPx": 53.199999999999996,
+              "obstacles": [
+                "domain",
+                "usecases"
+              ]
+            },
+            "supportedFixes": [
+              "increase the clear gap between the connected nodes to at least 70px",
+              "reposition the connected nodes together while preserving the full relationship label"
+            ]
+          },
+          {
+            "code": "composition/label-gap",
+            "severity": "error",
+            "message": "Label \"vía contrato\" has only 40px between \"usecases\" and \"repo_impl\"; it needs at least 84px to stay beside its route — increase that clear gap or place the connected nodes on another readable row, preserving the label.",
+            "subject": {
+              "diagramType": "architecture",
+              "collection": "connections",
+              "id": "uc-repo",
+              "from": "usecases",
+              "to": "repo_impl"
+            },
+            "evidence": {
+              "clearGapPx": 40,
+              "minimumGapPx": 84,
+              "labelWidthPx": 67.6,
+              "obstacles": [
+                "usecases",
+                "repo_impl"
+              ]
+            },
+            "supportedFixes": [
+              "increase the clear gap between the connected nodes to at least 84px",
+              "reposition the connected nodes together while preserving the full relationship label"
+            ]
+          }
+        ],
+        "provenance": "absent",
+        "update": {
+          "status": "unavailable",
+          "installedVersion": null,
+          "availableVersion": null,
+          "releaseNotes": null,
+          "checkedAt": null,
+          "source": null,
+          "noticeRequired": false,
+          "noticeText": null,
+          "reason": "disabled"
+        }
+      },
+      "execution": "embedded-in-deliver"
+    },
+    "deliver": {
+      "status": "not-run",
+      "execution": "blocked-by-validate"
+    }
+  },
+  "diagnostics": [
+    {
+      "code": "clean-flow/edge-through-node",
+      "severity": "error",
+      "message": "[clean-flow/edge-through-node] architecture connections[28] id \"remote-api\" \"remote_ds\" -> \"api_client\" crosses component \"models\" (unrelated to this relationship) on segment 1 [905, 830] -> [905, 670] (2px clearance) — adjust fromSide/toSide, set route/via, or move the component.",
+      "subject": {
+        "diagramType": "architecture",
+        "collection": "connections",
+        "index": 28,
+        "id": "remote-api",
+        "from": "remote_ds",
+        "to": "api_client"
+      },
+      "evidence": {
+        "obstacleKind": "component",
+        "obstacleId": "models",
+        "segmentIndex": 1,
+        "from": [
+          905,
+          830
+        ],
+        "to": [
+          905,
+          670
+        ],
+        "clearancePx": 2
+      },
+      "supportedFixes": [
+        "adjust fromSide/toSide, set route/via, or move the component"
+      ]
+    },
+    {
+      "code": "clean-flow/edge-through-node",
+      "severity": "error",
+      "message": "[clean-flow/edge-through-node] architecture connections[28] id \"remote-api\" \"remote_ds\" -> \"api_client\" crosses component \"share_helper\" (unrelated to this relationship) on segment 2 [905, 670] -> [1590, 670] (2px clearance) — adjust fromSide/toSide, set route/via, or move the component.",
+      "subject": {
+        "diagramType": "architecture",
+        "collection": "connections",
+        "index": 28,
+        "id": "remote-api",
+        "from": "remote_ds",
+        "to": "api_client"
+      },
+      "evidence": {
+        "obstacleKind": "component",
+        "obstacleId": "share_helper",
+        "segmentIndex": 2,
+        "from": [
+          905,
+          670
+        ],
+        "to": [
+          1590,
+          670
+        ],
+        "clearancePx": 2
+      },
+      "supportedFixes": [
+        "adjust fromSide/toSide, set route/via, or move the component"
+      ]
+    },
+    {
+      "code": "clean-flow/edge-through-node",
+      "severity": "error",
+      "message": "[clean-flow/edge-through-node] architecture connections[28] id \"remote-api\" \"remote_ds\" -> \"api_client\" crosses component \"share_file_cache\" (unrelated to this relationship) on segment 2 [905, 670] -> [1590, 670] (2px clearance) — adjust fromSide/toSide, set route/via, or move the component.",
+      "subject": {
+        "diagramType": "architecture",
+        "collection": "connections",
+        "index": 28,
+        "id": "remote-api",
+        "from": "remote_ds",
+        "to": "api_client"
+      },
+      "evidence": {
+        "obstacleKind": "component",
+        "obstacleId": "share_file_cache",
+        "segmentIndex": 2,
+        "from": [
+          905,
+          670
+        ],
+        "to": [
+          1590,
+          670
+        ],
+        "clearancePx": 2
+      },
+      "supportedFixes": [
+        "adjust fromSide/toSide, set route/via, or move the component"
+      ]
+    },
+    {
+      "code": "clean-flow/edge-through-node",
+      "severity": "error",
+      "message": "[clean-flow/edge-through-node] architecture connections[28] id \"remote-api\" \"remote_ds\" -> \"api_client\" crosses component \"prefs\" (unrelated to this relationship) on segment 2 [905, 670] -> [1590, 670] (2px clearance) — adjust fromSide/toSide, set route/via, or move the component.",
+      "subject": {
+        "diagramType": "architecture",
+        "collection": "connections",
+        "index": 28,
+        "id": "remote-api",
+        "from": "remote_ds",
+        "to": "api_client"
+      },
+      "evidence": {
+        "obstacleKind": "component",
+        "obstacleId": "prefs",
+        "segmentIndex": 2,
+        "from": [
+          905,
+          670
+        ],
+        "to": [
+          1590,
+          670
+        ],
+        "clearancePx": 2
+      },
+      "supportedFixes": [
+        "adjust fromSide/toSide, set route/via, or move the component"
+      ]
+    },
+    {
+      "code": "clean-flow/edge-through-node",
+      "severity": "error",
+      "message": "[clean-flow/edge-through-node] architecture connections[28] id \"remote-api\" \"remote_ds\" -> \"api_client\" crosses component \"local_ds\" (unrelated to this relationship) on segment 0 [220, 830] -> [905, 830] (2px clearance) — adjust fromSide/toSide, set route/via, or move the component.",
+      "subject": {
+        "diagramType": "architecture",
+        "collection": "connections",
+        "index": 28,
+        "id": "remote-api",
+        "from": "remote_ds",
+        "to": "api_client"
+      },
+      "evidence": {
+        "obstacleKind": "component",
+        "obstacleId": "local_ds",
+        "segmentIndex": 0,
+        "from": [
+          220,
+          830
+        ],
+        "to": [
+          905,
+          830
+        ],
+        "clearancePx": 2
+      },
+      "supportedFixes": [
+        "adjust fromSide/toSide, set route/via, or move the component"
+      ]
+    },
+    {
+      "code": "clean-flow/edge-through-node",
+      "severity": "error",
+      "message": "[clean-flow/edge-through-node] architecture connections[28] id \"remote-api\" \"remote_ds\" -> \"api_client\" crosses component \"fav_ds\" (unrelated to this relationship) on segment 0 [220, 830] -> [905, 830] (2px clearance) — adjust fromSide/toSide, set route/via, or move the component.",
+      "subject": {
+        "diagramType": "architecture",
+        "collection": "connections",
+        "index": 28,
+        "id": "remote-api",
+        "from": "remote_ds",
+        "to": "api_client"
+      },
+      "evidence": {
+        "obstacleKind": "component",
+        "obstacleId": "fav_ds",
+        "segmentIndex": 0,
+        "from": [
+          220,
+          830
+        ],
+        "to": [
+          905,
+          830
+        ],
+        "clearancePx": 2
+      },
+      "supportedFixes": [
+        "adjust fromSide/toSide, set route/via, or move the component"
+      ]
+    },
+    {
+      "code": "clean-flow/edge-through-node",
+      "severity": "error",
+      "message": "[clean-flow/edge-through-node] architecture connections[28] id \"remote-api\" \"remote_ds\" -> \"api_client\" crosses component \"asset_ds\" (unrelated to this relationship) on segment 0 [220, 830] -> [905, 830] (2px clearance) — adjust fromSide/toSide, set route/via, or move the component.",
+      "subject": {
+        "diagramType": "architecture",
+        "collection": "connections",
+        "index": 28,
+        "id": "remote-api",
+        "from": "remote_ds",
+        "to": "api_client"
+      },
+      "evidence": {
+        "obstacleKind": "component",
+        "obstacleId": "asset_ds",
+        "segmentIndex": 0,
+        "from": [
+          220,
+          830
+        ],
+        "to": [
+          905,
+          830
+        ],
+        "clearancePx": 2
+      },
+      "supportedFixes": [
+        "adjust fromSide/toSide, set route/via, or move the component"
+      ]
+    },
+    {
+      "code": "clean-flow/edge-through-node",
+      "severity": "error",
+      "message": "[clean-flow/edge-through-node] architecture connections[30] id \"local-prefs\" \"local_ds\" -> \"prefs\" crosses component \"models\" (unrelated to this relationship) on segment 1 [900, 830] -> [900, 677] (2px clearance) — adjust fromSide/toSide, set route/via, or move the component.",
+      "subject": {
+        "diagramType": "architecture",
+        "collection": "connections",
+        "index": 30,
+        "id": "local-prefs",
+        "from": "local_ds",
+        "to": "prefs"
+      },
+      "evidence": {
+        "obstacleKind": "component",
+        "obstacleId": "models",
+        "segmentIndex": 1,
+        "from": [
+          900,
+          830
+        ],
+        "to": [
+          900,
+          677
+        ],
+        "clearancePx": 2
+      },
+      "supportedFixes": [
+        "adjust fromSide/toSide, set route/via, or move the component"
+      ]
+    },
+    {
+      "code": "clean-flow/edge-through-node",
+      "severity": "error",
+      "message": "[clean-flow/edge-through-node] architecture connections[30] id \"local-prefs\" \"local_ds\" -> \"prefs\" crosses component \"share_helper\" (unrelated to this relationship) on segment 2 [900, 677] -> [1370, 677] (2px clearance) — adjust fromSide/toSide, set route/via, or move the component.",
+      "subject": {
+        "diagramType": "architecture",
+        "collection": "connections",
+        "index": 30,
+        "id": "local-prefs",
+        "from": "local_ds",
+        "to": "prefs"
+      },
+      "evidence": {
+        "obstacleKind": "component",
+        "obstacleId": "share_helper",
+        "segmentIndex": 2,
+        "from": [
+          900,
+          677
+        ],
+        "to": [
+          1370,
+          677
+        ],
+        "clearancePx": 2
+      },
+      "supportedFixes": [
+        "adjust fromSide/toSide, set route/via, or move the component"
+      ]
+    },
+    {
+      "code": "clean-flow/edge-through-node",
+      "severity": "error",
+      "message": "[clean-flow/edge-through-node] architecture connections[30] id \"local-prefs\" \"local_ds\" -> \"prefs\" crosses component \"share_file_cache\" (unrelated to this relationship) on segment 2 [900, 677] -> [1370, 677] (2px clearance) — adjust fromSide/toSide, set route/via, or move the component.",
+      "subject": {
+        "diagramType": "architecture",
+        "collection": "connections",
+        "index": 30,
+        "id": "local-prefs",
+        "from": "local_ds",
+        "to": "prefs"
+      },
+      "evidence": {
+        "obstacleKind": "component",
+        "obstacleId": "share_file_cache",
+        "segmentIndex": 2,
+        "from": [
+          900,
+          677
+        ],
+        "to": [
+          1370,
+          677
+        ],
+        "clearancePx": 2
+      },
+      "supportedFixes": [
+        "adjust fromSide/toSide, set route/via, or move the component"
+      ]
+    },
+    {
+      "code": "clean-flow/edge-through-node",
+      "severity": "error",
+      "message": "[clean-flow/edge-through-node] architecture connections[30] id \"local-prefs\" \"local_ds\" -> \"prefs\" crosses component \"fav_ds\" (unrelated to this relationship) on segment 0 [430, 830] -> [900, 830] (2px clearance) — adjust fromSide/toSide, set route/via, or move the component.",
+      "subject": {
+        "diagramType": "architecture",
+        "collection": "connections",
+        "index": 30,
+        "id": "local-prefs",
+        "from": "local_ds",
+        "to": "prefs"
+      },
+      "evidence": {
+        "obstacleKind": "component",
+        "obstacleId": "fav_ds",
+        "segmentIndex": 0,
+        "from": [
+          430,
+          830
+        ],
+        "to": [
+          900,
+          830
+        ],
+        "clearancePx": 2
+      },
+      "supportedFixes": [
+        "adjust fromSide/toSide, set route/via, or move the component"
+      ]
+    },
+    {
+      "code": "clean-flow/edge-through-node",
+      "severity": "error",
+      "message": "[clean-flow/edge-through-node] architecture connections[30] id \"local-prefs\" \"local_ds\" -> \"prefs\" crosses component \"asset_ds\" (unrelated to this relationship) on segment 0 [430, 830] -> [900, 830] (2px clearance) — adjust fromSide/toSide, set route/via, or move the component.",
+      "subject": {
+        "diagramType": "architecture",
+        "collection": "connections",
+        "index": 30,
+        "id": "local-prefs",
+        "from": "local_ds",
+        "to": "prefs"
+      },
+      "evidence": {
+        "obstacleKind": "component",
+        "obstacleId": "asset_ds",
+        "segmentIndex": 0,
+        "from": [
+          430,
+          830
+        ],
+        "to": [
+          900,
+          830
+        ],
+        "clearancePx": 2
+      },
+      "supportedFixes": [
+        "adjust fromSide/toSide, set route/via, or move the component"
+      ]
+    },
+    {
+      "code": "clean-flow/edge-through-node",
+      "severity": "error",
+      "message": "[clean-flow/edge-through-node] architecture connections[35] id \"gallery-img\" \"gallery_page\" -> \"image_cache\" crosses component \"fullscreen_page\" (unrelated to this relationship) on segment 0 [630, 364] -> [1110, 364] (2px clearance) — adjust fromSide/toSide, set route/via, or move the component.",
+      "subject": {
+        "diagramType": "architecture",
+        "collection": "connections",
+        "index": 35,
+        "id": "gallery-img",
+        "from": "gallery_page",
+        "to": "image_cache"
+      },
+      "evidence": {
+        "obstacleKind": "component",
+        "obstacleId": "fullscreen_page",
+        "segmentIndex": 0,
+        "from": [
+          630,
+          364
+        ],
+        "to": [
+          1110,
+          364
+        ],
+        "clearancePx": 2
+      },
+      "supportedFixes": [
+        "adjust fromSide/toSide, set route/via, or move the component"
+      ]
+    },
+    {
+      "code": "clean-flow/edge-through-node",
+      "severity": "error",
+      "message": "[clean-flow/edge-through-node] architecture connections[35] id \"gallery-img\" \"gallery_page\" -> \"image_cache\" crosses component \"favorites_page\" (unrelated to this relationship) on segment 0 [630, 364] -> [1110, 364] (2px clearance) — adjust fromSide/toSide, set route/via, or move the component.",
+      "subject": {
+        "diagramType": "architecture",
+        "collection": "connections",
+        "index": 35,
+        "id": "gallery-img",
+        "from": "gallery_page",
+        "to": "image_cache"
+      },
+      "evidence": {
+        "obstacleKind": "component",
+        "obstacleId": "favorites_page",
+        "segmentIndex": 0,
+        "from": [
+          630,
+          364
+        ],
+        "to": [
+          1110,
+          364
+        ],
+        "clearancePx": 2
+      },
+      "supportedFixes": [
+        "adjust fromSide/toSide, set route/via, or move the component"
+      ]
+    },
+    {
+      "code": "clean-flow/edge-through-node",
+      "severity": "error",
+      "message": "[clean-flow/edge-through-node] architecture connections[35] id \"gallery-img\" \"gallery_page\" -> \"image_cache\" crosses component \"settings_page\" (unrelated to this relationship) on segment 0 [630, 364] -> [1110, 364] (2px clearance) — adjust fromSide/toSide, set route/via, or move the component.",
+      "subject": {
+        "diagramType": "architecture",
+        "collection": "connections",
+        "index": 35,
+        "id": "gallery-img",
+        "from": "gallery_page",
+        "to": "image_cache"
+      },
+      "evidence": {
+        "obstacleKind": "component",
+        "obstacleId": "settings_page",
+        "segmentIndex": 0,
+        "from": [
+          630,
+          364
+        ],
+        "to": [
+          1110,
+          364
+        ],
+        "clearancePx": 2
+      },
+      "supportedFixes": [
+        "adjust fromSide/toSide, set route/via, or move the component"
+      ]
+    },
+    {
+      "code": "clean-flow/edge-through-node",
+      "severity": "error",
+      "message": "[clean-flow/edge-through-node] architecture connections[35] id \"gallery-img\" \"gallery_page\" -> \"image_cache\" crosses component \"ad_manager\" (unrelated to this relationship) on segment 1 [1110, 364] -> [1110, 517] (2px clearance) — adjust fromSide/toSide, set route/via, or move the component.",
+      "subject": {
+        "diagramType": "architecture",
+        "collection": "connections",
+        "index": 35,
+        "id": "gallery-img",
+        "from": "gallery_page",
+        "to": "image_cache"
+      },
+      "evidence": {
+        "obstacleKind": "component",
+        "obstacleId": "ad_manager",
+        "segmentIndex": 1,
+        "from": [
+          1110,
+          364
+        ],
+        "to": [
+          1110,
+          517
+        ],
+        "clearancePx": 2
+      },
+      "supportedFixes": [
+        "adjust fromSide/toSide, set route/via, or move the component"
+      ]
+    },
+    {
+      "code": "clean-flow/edge-through-node",
+      "severity": "error",
+      "message": "[clean-flow/edge-through-node] architecture connections[35] id \"gallery-img\" \"gallery_page\" -> \"image_cache\" crosses component \"l10n\" (unrelated to this relationship) on segment 2 [1110, 517] -> [1590, 517] (2px clearance) — adjust fromSide/toSide, set route/via, or move the component.",
+      "subject": {
+        "diagramType": "architecture",
+        "collection": "connections",
+        "index": 35,
+        "id": "gallery-img",
+        "from": "gallery_page",
+        "to": "image_cache"
+      },
+      "evidence": {
+        "obstacleKind": "component",
+        "obstacleId": "l10n",
+        "segmentIndex": 2,
+        "from": [
+          1110,
+          517
+        ],
+        "to": [
+          1590,
+          517
+        ],
+        "clearancePx": 2
+      },
+      "supportedFixes": [
+        "adjust fromSide/toSide, set route/via, or move the component"
+      ]
+    },
+    {
+      "code": "clean-flow/edge-through-node",
+      "severity": "error",
+      "message": "[clean-flow/edge-through-node] architecture connections[35] id \"gallery-img\" \"gallery_page\" -> \"image_cache\" crosses component \"banner_widget\" (unrelated to this relationship) on segment 2 [1110, 517] -> [1590, 517] (2px clearance) — adjust fromSide/toSide, set route/via, or move the component.",
+      "subject": {
+        "diagramType": "architecture",
+        "collection": "connections",
+        "index": 35,
+        "id": "gallery-img",
+        "from": "gallery_page",
+        "to": "image_cache"
+      },
+      "evidence": {
+        "obstacleKind": "component",
+        "obstacleId": "banner_widget",
+        "segmentIndex": 2,
+        "from": [
+          1110,
+          517
+        ],
+        "to": [
+          1590,
+          517
+        ],
+        "clearancePx": 2
+      },
+      "supportedFixes": [
+        "adjust fromSide/toSide, set route/via, or move the component"
+      ]
+    },
+    {
+      "code": "clean-flow/edge-through-node",
+      "severity": "error",
+      "message": "[clean-flow/edge-through-node] architecture connections[40] id \"banner-page\" \"banner_widget\" -> \"gallery_page\" crosses component \"fullscreen_page\" (unrelated to this relationship) on segment 2 [1005, 350] -> [630, 350] (2px clearance) — adjust fromSide/toSide, set route/via, or move the component.",
+      "subject": {
+        "diagramType": "architecture",
+        "collection": "connections",
+        "index": 40,
+        "id": "banner-page",
+        "from": "banner_widget",
+        "to": "gallery_page"
+      },
+      "evidence": {
+        "obstacleKind": "component",
+        "obstacleId": "fullscreen_page",
+        "segmentIndex": 2,
+        "from": [
+          1005,
+          350
+        ],
+        "to": [
+          630,
+          350
+        ],
+        "clearancePx": 2
+      },
+      "supportedFixes": [
+        "adjust fromSide/toSide, set route/via, or move the component"
+      ]
+    },
+    {
+      "code": "clean-flow/edge-through-node",
+      "severity": "error",
+      "message": "[clean-flow/edge-through-node] architecture connections[40] id \"banner-page\" \"banner_widget\" -> \"gallery_page\" crosses component \"favorites_page\" (unrelated to this relationship) on segment 1 [1005, 503] -> [1005, 350] (2px clearance) — adjust fromSide/toSide, set route/via, or move the component.",
+      "subject": {
+        "diagramType": "architecture",
+        "collection": "connections",
+        "index": 40,
+        "id": "banner-page",
+        "from": "banner_widget",
+        "to": "gallery_page"
+      },
+      "evidence": {
+        "obstacleKind": "component",
+        "obstacleId": "favorites_page",
+        "segmentIndex": 1,
+        "from": [
+          1005,
+          503
+        ],
+        "to": [
+          1005,
+          350
+        ],
+        "clearancePx": 2
+      },
+      "supportedFixes": [
+        "adjust fromSide/toSide, set route/via, or move the component"
+      ]
+    },
+    {
+      "code": "clean-flow/edge-through-node",
+      "severity": "error",
+      "message": "[clean-flow/edge-through-node] architecture connections[40] id \"banner-page\" \"banner_widget\" -> \"gallery_page\" crosses component \"ad_manager\" (unrelated to this relationship) on segment 0 [1380, 503] -> [1005, 503] (2px clearance) — adjust fromSide/toSide, set route/via, or move the component.",
+      "subject": {
+        "diagramType": "architecture",
+        "collection": "connections",
+        "index": 40,
+        "id": "banner-page",
+        "from": "banner_widget",
+        "to": "gallery_page"
+      },
+      "evidence": {
+        "obstacleKind": "component",
+        "obstacleId": "ad_manager",
+        "segmentIndex": 0,
+        "from": [
+          1380,
+          503
+        ],
+        "to": [
+          1005,
+          503
+        ],
+        "clearancePx": 2
+      },
+      "supportedFixes": [
+        "adjust fromSide/toSide, set route/via, or move the component"
+      ]
+    },
+    {
+      "code": "clean-flow/edge-through-node",
+      "severity": "error",
+      "message": "[clean-flow/edge-through-node] architecture connections[40] id \"banner-page\" \"banner_widget\" -> \"gallery_page\" crosses component \"l10n\" (unrelated to this relationship) on segment 0 [1380, 503] -> [1005, 503] (2px clearance) — adjust fromSide/toSide, set route/via, or move the component.",
+      "subject": {
+        "diagramType": "architecture",
+        "collection": "connections",
+        "index": 40,
+        "id": "banner-page",
+        "from": "banner_widget",
+        "to": "gallery_page"
+      },
+      "evidence": {
+        "obstacleKind": "component",
+        "obstacleId": "l10n",
+        "segmentIndex": 0,
+        "from": [
+          1380,
+          503
+        ],
+        "to": [
+          1005,
+          503
+        ],
+        "clearancePx": 2
+      },
+      "supportedFixes": [
+        "adjust fromSide/toSide, set route/via, or move the component"
+      ]
+    },
+    {
+      "code": "composition/ambiguous-corridor",
+      "severity": "error",
+      "message": "[composition/ambiguous-corridor] showcase architecture connections[27] id \"repo-asset\" \"repo_impl\" -> \"asset_ds\" shares a 24px corridor with connections[28] id \"remote-api\" \"remote_ds\" -> \"api_client\" at [656, 830] -> [680, 830] (segments 4 and 0; minimum 8px) — adjust route/via or fromSide/toSide so distinct connections do not visually merge.",
+      "subject": {
+        "diagramType": "architecture",
+        "collection": "connections",
+        "index": 27,
+        "id": "repo-asset",
+        "from": "repo_impl",
+        "to": "asset_ds"
+      },
+      "evidence": {
+        "otherRelationship": {
+          "diagramType": "architecture",
+          "collection": "connections",
+          "index": 28,
+          "id": "remote-api",
+          "from": "remote_ds",
+          "to": "api_client"
+        },
+        "overlapLengthPx": 24,
+        "minimumPx": 8,
+        "from": [
+          656,
+          830
+        ],
+        "to": [
+          680,
+          830
+        ],
+        "segmentIndex": 4,
+        "otherSegmentIndex": 0
+      },
+      "supportedFixes": [
+        "adjust route/via or fromSide/toSide so distinct connections do not visually merge"
+      ]
+    },
+    {
+      "code": "composition/ambiguous-corridor",
+      "severity": "error",
+      "message": "[composition/ambiguous-corridor] showcase architecture connections[27] id \"repo-asset\" \"repo_impl\" -> \"asset_ds\" shares a 24px corridor with connections[30] id \"local-prefs\" \"local_ds\" -> \"prefs\" at [656, 830] -> [680, 830] (segments 4 and 0; minimum 8px) — adjust route/via or fromSide/toSide so distinct connections do not visually merge.",
+      "subject": {
+        "diagramType": "architecture",
+        "collection": "connections",
+        "index": 27,
+        "id": "repo-asset",
+        "from": "repo_impl",
+        "to": "asset_ds"
+      },
+      "evidence": {
+        "otherRelationship": {
+          "diagramType": "architecture",
+          "collection": "connections",
+          "index": 30,
+          "id": "local-prefs",
+          "from": "local_ds",
+          "to": "prefs"
+        },
+        "overlapLengthPx": 24,
+        "minimumPx": 8,
+        "from": [
+          656,
+          830
+        ],
+        "to": [
+          680,
+          830
+        ],
+        "segmentIndex": 4,
+        "otherSegmentIndex": 0
+      },
+      "supportedFixes": [
+        "adjust route/via or fromSide/toSide so distinct connections do not visually merge"
+      ]
+    },
+    {
+      "code": "composition/ambiguous-corridor",
+      "severity": "error",
+      "message": "[composition/ambiguous-corridor] showcase architecture connections[28] id \"remote-api\" \"remote_ds\" -> \"api_client\" shares a 470px corridor with connections[30] id \"local-prefs\" \"local_ds\" -> \"prefs\" at [430, 830] -> [900, 830] (segments 0 and 0; minimum 8px) — adjust route/via or fromSide/toSide so distinct connections do not visually merge.",
+      "subject": {
+        "diagramType": "architecture",
+        "collection": "connections",
+        "index": 28,
+        "id": "remote-api",
+        "from": "remote_ds",
+        "to": "api_client"
+      },
+      "evidence": {
+        "otherRelationship": {
+          "diagramType": "architecture",
+          "collection": "connections",
+          "index": 30,
+          "id": "local-prefs",
+          "from": "local_ds",
+          "to": "prefs"
+        },
+        "overlapLengthPx": 470,
+        "minimumPx": 8,
+        "from": [
+          430,
+          830
+        ],
+        "to": [
+          900,
+          830
+        ],
+        "segmentIndex": 0,
+        "otherSegmentIndex": 0
+      },
+      "supportedFixes": [
+        "adjust route/via or fromSide/toSide so distinct connections do not visually merge"
+      ]
+    },
+    {
+      "code": "composition/ambiguous-corridor",
+      "severity": "error",
+      "message": "[composition/ambiguous-corridor] showcase architecture connections[30] id \"local-prefs\" \"local_ds\" -> \"prefs\" shares a 40px corridor with connections[45] id \"share-file\" \"share_helper\" -> \"share_file_cache\" at [1130, 677] -> [1170, 677] (segments 2 and 0; minimum 8px) — adjust route/via or fromSide/toSide so distinct connections do not visually merge.",
+      "subject": {
+        "diagramType": "architecture",
+        "collection": "connections",
+        "index": 30,
+        "id": "local-prefs",
+        "from": "local_ds",
+        "to": "prefs"
+      },
+      "evidence": {
+        "otherRelationship": {
+          "diagramType": "architecture",
+          "collection": "connections",
+          "index": 45,
+          "id": "share-file",
+          "from": "share_helper",
+          "to": "share_file_cache"
+        },
+        "overlapLengthPx": 40,
+        "minimumPx": 8,
+        "from": [
+          1130,
+          677
+        ],
+        "to": [
+          1170,
+          677
+        ],
+        "segmentIndex": 2,
+        "otherSegmentIndex": 0
+      },
+      "supportedFixes": [
+        "adjust route/via or fromSide/toSide so distinct connections do not visually merge"
+      ]
+    },
+    {
+      "code": "composition/ambiguous-corridor",
+      "severity": "error",
+      "message": "[composition/ambiguous-corridor] showcase architecture connections[35] id \"gallery-img\" \"gallery_page\" -> \"image_cache\" shares a 24px corridor with connections[39] id \"ad-banner\" \"ad_manager\" -> \"banner_widget\" at [1140, 517] -> [1164, 517] (segments 2 and 0; minimum 8px) — adjust route/via or fromSide/toSide so distinct connections do not visually merge.",
+      "subject": {
+        "diagramType": "architecture",
+        "collection": "connections",
+        "index": 35,
+        "id": "gallery-img",
+        "from": "gallery_page",
+        "to": "image_cache"
+      },
+      "evidence": {
+        "otherRelationship": {
+          "diagramType": "architecture",
+          "collection": "connections",
+          "index": 39,
+          "id": "ad-banner",
+          "from": "ad_manager",
+          "to": "banner_widget"
+        },
+        "overlapLengthPx": 24,
+        "minimumPx": 8,
+        "from": [
+          1140,
+          517
+        ],
+        "to": [
+          1164,
+          517
+        ],
+        "segmentIndex": 2,
+        "otherSegmentIndex": 0
+      },
+      "supportedFixes": [
+        "adjust route/via or fromSide/toSide so distinct connections do not visually merge"
+      ]
+    },
+    {
+      "code": "composition/label-route-clearance",
+      "severity": "error",
+      "message": "[composition/label-route-clearance] showcase architecture label \"setupDependencies()\" on connections[1] id \"bootstrap-di\" \"bootstrap\" -> \"di\" label \"setupDependencies()\" is 0px from connections[3] id \"bootstrap-app\" \"bootstrap\" -> \"root_widget\" label \"runApp\" segment 0 [200, 196] -> [224, 196] (label rect [169, 190, 101, 14]; minimum 4px) — adjust labelAt, labelDx, labelDy, or labelSegment; otherwise adjust the other relationship route/via/channel.",
+      "subject": {
+        "diagramType": "architecture",
+        "collection": "connections",
+        "index": 1,
+        "id": "bootstrap-di",
+        "from": "bootstrap",
+        "to": "di"
+      },
+      "evidence": {
+        "label": "setupDependencies()",
+        "otherRelationship": {
+          "diagramType": "architecture",
+          "collection": "connections",
+          "index": 3,
+          "id": "bootstrap-app",
+          "from": "bootstrap",
+          "to": "root_widget"
+        },
+        "segmentIndex": 0,
+        "clearancePx": 0,
+        "minimumPx": 4,
+        "labelRect": {
+          "relation": {
+            "id": "bootstrap-di",
+            "from": "bootstrap",
+            "to": "di",
+            "label": "setupDependencies()"
+          },
+          "relationIndex": 1,
+          "label": "setupDependencies()",
+          "x": 169.4,
+          "y": 190,
+          "width": 101.2,
+          "height": 14,
+          "lx": 220,
+          "ly": 200
+        },
+        "from": [
+          200,
+          196
+        ],
+        "to": [
+          224,
+          196
+        ]
+      },
+      "supportedFixes": [
+        "adjust labelAt, labelDx, labelDy, or labelSegment; otherwise adjust the other relationship route/via/channel"
+      ]
+    },
+    {
+      "code": "composition/label-route-clearance",
+      "severity": "error",
+      "message": "[composition/label-route-clearance] showcase architecture label \"setupDependencies()\" on connections[1] id \"bootstrap-di\" \"bootstrap\" -> \"di\" label \"setupDependencies()\" is 0px from connections[11] id \"shell-search\" \"root_shell\" -> \"search_page\" label \"abrir\" segment 4 [203, 176] -> [203, 296] (label rect [169, 190, 101, 14]; minimum 4px) — adjust labelAt, labelDx, labelDy, or labelSegment; otherwise adjust the other relationship route/via/channel.",
+      "subject": {
+        "diagramType": "architecture",
+        "collection": "connections",
+        "index": 1,
+        "id": "bootstrap-di",
+        "from": "bootstrap",
+        "to": "di"
+      },
+      "evidence": {
+        "label": "setupDependencies()",
+        "otherRelationship": {
+          "diagramType": "architecture",
+          "collection": "connections",
+          "index": 11,
+          "id": "shell-search",
+          "from": "root_shell",
+          "to": "search_page"
+        },
+        "segmentIndex": 4,
+        "clearancePx": 0,
+        "minimumPx": 4,
+        "labelRect": {
+          "relation": {
+            "id": "bootstrap-di",
+            "from": "bootstrap",
+            "to": "di",
+            "label": "setupDependencies()"
+          },
+          "relationIndex": 1,
+          "label": "setupDependencies()",
+          "x": 169.4,
+          "y": 190,
+          "width": 101.2,
+          "height": 14,
+          "lx": 220,
+          "ly": 200
+        },
+        "from": [
+          203,
+          176
+        ],
+        "to": [
+          203,
+          296
+        ]
+      },
+      "supportedFixes": [
+        "adjust labelAt, labelDx, labelDy, or labelSegment; otherwise adjust the other relationship route/via/channel"
+      ]
+    },
+    {
+      "code": "composition/label-route-clearance",
+      "severity": "error",
+      "message": "[composition/label-route-clearance] showcase architecture label \"resuelve singletons\" on connections[4] id \"di-app\" \"di\" -> \"root_widget\" label \"resuelve singletons\" is 0px from connections[3] id \"bootstrap-app\" \"bootstrap\" -> \"root_widget\" label \"runApp\" segment 3 [416, 177] -> [416, 203] (label rect [369, 197, 101, 14]; minimum 4px) — adjust labelAt, labelDx, labelDy, or labelSegment; otherwise adjust the other relationship route/via/channel.",
+      "subject": {
+        "diagramType": "architecture",
+        "collection": "connections",
+        "index": 4,
+        "id": "di-app",
+        "from": "di",
+        "to": "root_widget"
+      },
+      "evidence": {
+        "label": "resuelve singletons",
+        "otherRelationship": {
+          "diagramType": "architecture",
+          "collection": "connections",
+          "index": 3,
+          "id": "bootstrap-app",
+          "from": "bootstrap",
+          "to": "root_widget"
+        },
+        "segmentIndex": 3,
+        "clearancePx": 0,
+        "minimumPx": 4,
+        "labelRect": {
+          "relation": {
+            "id": "di-app",
+            "from": "di",
+            "to": "root_widget",
+            "label": "resuelve singletons"
+          },
+          "relationIndex": 4,
+          "label": "resuelve singletons",
+          "x": 369.4,
+          "y": 197,
+          "width": 101.2,
+          "height": 14,
+          "lx": 420,
+          "ly": 207
+        },
+        "from": [
+          416,
+          177
+        ],
+        "to": [
+          416,
+          203
+        ]
+      },
+      "supportedFixes": [
+        "adjust labelAt, labelDx, labelDy, or labelSegment; otherwise adjust the other relationship route/via/channel"
+      ]
+    },
+    {
+      "code": "composition/label-route-clearance",
+      "severity": "error",
+      "message": "[composition/label-route-clearance] showcase architecture label \"datos listos\" on connections[10] id \"splash-shell\" \"splash\" -> \"root_shell\" label \"datos listos\" is 0px from connections[13] id \"shell-gallery\" \"root_shell\" -> \"gallery_page\" label \"tab Galería\" segment 0 [870, 196] -> [846, 196] (label rect [816, 190, 68, 14]; minimum 4px) — adjust labelAt, labelDx, labelDy, or labelSegment; otherwise adjust the other relationship route/via/channel.",
+      "subject": {
+        "diagramType": "architecture",
+        "collection": "connections",
+        "index": 10,
+        "id": "splash-shell",
+        "from": "splash",
+        "to": "root_shell"
+      },
+      "evidence": {
+        "label": "datos listos",
+        "otherRelationship": {
+          "diagramType": "architecture",
+          "collection": "connections",
+          "index": 13,
+          "id": "shell-gallery",
+          "from": "root_shell",
+          "to": "gallery_page"
+        },
+        "segmentIndex": 0,
+        "clearancePx": 0,
+        "minimumPx": 4,
+        "labelRect": {
+          "relation": {
+            "id": "splash-shell",
+            "from": "splash",
+            "to": "root_shell",
+            "label": "datos listos"
+          },
+          "relationIndex": 10,
+          "label": "datos listos",
+          "x": 816.2,
+          "y": 190,
+          "width": 67.6,
+          "height": 14,
+          "lx": 850,
+          "ly": 200
+        },
+        "from": [
+          870,
+          196
+        ],
+        "to": [
+          846,
+          196
+        ]
+      },
+      "supportedFixes": [
+        "adjust labelAt, labelDx, labelDy, or labelSegment; otherwise adjust the other relationship route/via/channel"
+      ]
+    },
+    {
+      "code": "composition/label-route-clearance",
+      "severity": "error",
+      "message": "[composition/label-route-clearance] showcase architecture label \"opera con\" on connections[22] id \"uc-domain\" \"usecases\" -> \"domain\" label \"opera con\" is 0px from connections[24] id \"repo-remote\" \"repo_impl\" -> \"remote_ds\" label \"fetchAll\" segment 3 [223, 637] -> [223, 776] (label rect [213, 650, 53, 14]; minimum 4px) — adjust labelAt, labelDx, labelDy, or labelSegment; otherwise adjust the other relationship route/via/channel.",
+      "subject": {
+        "diagramType": "architecture",
+        "collection": "connections",
+        "index": 22,
+        "id": "uc-domain",
+        "from": "usecases",
+        "to": "domain"
+      },
+      "evidence": {
+        "label": "opera con",
+        "otherRelationship": {
+          "diagramType": "architecture",
+          "collection": "connections",
+          "index": 24,
+          "id": "repo-remote",
+          "from": "repo_impl",
+          "to": "remote_ds"
+        },
+        "segmentIndex": 3,
+        "clearancePx": 0,
+        "minimumPx": 4,
+        "labelRect": {
+          "relation": {
+            "id": "uc-domain",
+            "from": "usecases",
+            "to": "domain",
+            "label": "opera con"
+          },
+          "relationIndex": 22,
+          "label": "opera con",
+          "x": 213.4,
+          "y": 650,
+          "width": 53.199999999999996,
+          "height": 14,
+          "lx": 240,
+          "ly": 660
+        },
+        "from": [
+          223,
+          637
+        ],
+        "to": [
+          223,
+          776
+        ]
+      },
+      "supportedFixes": [
+        "adjust labelAt, labelDx, labelDy, or labelSegment; otherwise adjust the other relationship route/via/channel"
+      ]
+    },
+    {
+      "code": "composition/label-route-clearance",
+      "severity": "error",
+      "message": "[composition/label-route-clearance] showcase architecture label \"opera con\" on connections[22] id \"uc-domain\" \"usecases\" -> \"domain\" label \"opera con\" is 0px from connections[32] id \"model-remote\" \"models\" -> \"remote_ds\" label \"fromJson\" segment 2 [244, 612] -> [244, 816] (label rect [213, 650, 53, 14]; minimum 4px) — adjust labelAt, labelDx, labelDy, or labelSegment; otherwise adjust the other relationship route/via/channel.",
+      "subject": {
+        "diagramType": "architecture",
+        "collection": "connections",
+        "index": 22,
+        "id": "uc-domain",
+        "from": "usecases",
+        "to": "domain"
+      },
+      "evidence": {
+        "label": "opera con",
+        "otherRelationship": {
+          "diagramType": "architecture",
+          "collection": "connections",
+          "index": 32,
+          "id": "model-remote",
+          "from": "models",
+          "to": "remote_ds"
+        },
+        "segmentIndex": 2,
+        "clearancePx": 0,
+        "minimumPx": 4,
+        "labelRect": {
+          "relation": {
+            "id": "uc-domain",
+            "from": "usecases",
+            "to": "domain",
+            "label": "opera con"
+          },
+          "relationIndex": 22,
+          "label": "opera con",
+          "x": 213.4,
+          "y": 650,
+          "width": 53.199999999999996,
+          "height": 14,
+          "lx": 240,
+          "ly": 660
+        },
+        "from": [
+          244,
+          612
+        ],
+        "to": [
+          244,
+          816
+        ]
+      },
+      "supportedFixes": [
+        "adjust labelAt, labelDx, labelDy, or labelSegment; otherwise adjust the other relationship route/via/channel"
+      ]
+    },
+    {
+      "code": "composition/label-route-clearance",
+      "severity": "error",
+      "message": "[composition/label-route-clearance] showcase architecture label \"vía contrato\" on connections[23] id \"uc-repo\" \"usecases\" -> \"repo_impl\" label \"vía contrato\" is 0px from connections[24] id \"repo-remote\" \"repo_impl\" -> \"remote_ds\" label \"fetchAll\" segment 0 [490, 656] -> [466, 656] (label rect [436, 650, 68, 14]; minimum 4px) — adjust labelAt, labelDx, labelDy, or labelSegment; otherwise adjust the other relationship route/via/channel.",
+      "subject": {
+        "diagramType": "architecture",
+        "collection": "connections",
+        "index": 23,
+        "id": "uc-repo",
+        "from": "usecases",
+        "to": "repo_impl"
+      },
+      "evidence": {
+        "label": "vía contrato",
+        "otherRelationship": {
+          "diagramType": "architecture",
+          "collection": "connections",
+          "index": 24,
+          "id": "repo-remote",
+          "from": "repo_impl",
+          "to": "remote_ds"
+        },
+        "segmentIndex": 0,
+        "clearancePx": 0,
+        "minimumPx": 4,
+        "labelRect": {
+          "relation": {
+            "id": "uc-repo",
+            "from": "usecases",
+            "to": "repo_impl",
+            "label": "vía contrato"
+          },
+          "relationIndex": 23,
+          "label": "vía contrato",
+          "x": 436.2,
+          "y": 650,
+          "width": 67.6,
+          "height": 14,
+          "lx": 470,
+          "ly": 660
+        },
+        "from": [
+          490,
+          656
+        ],
+        "to": [
+          466,
+          656
+        ]
+      },
+      "supportedFixes": [
+        "adjust labelAt, labelDx, labelDy, or labelSegment; otherwise adjust the other relationship route/via/channel"
+      ]
+    },
+    {
+      "code": "composition/label-gap",
+      "severity": "error",
+      "message": "Label \"setupDependencies()\" has only 40px between \"bootstrap\" and \"di\"; it needs at least 118px to stay beside its route — increase that clear gap or place the connected nodes on another readable row, preserving the label.",
+      "subject": {
+        "diagramType": "architecture",
+        "collection": "connections",
+        "id": "bootstrap-di",
+        "from": "bootstrap",
+        "to": "di"
+      },
+      "evidence": {
+        "clearGapPx": 40,
+        "minimumGapPx": 118,
+        "labelWidthPx": 101.2,
+        "obstacles": [
+          "bootstrap",
+          "di"
+        ]
+      },
+      "supportedFixes": [
+        "increase the clear gap between the connected nodes to at least 118px",
+        "reposition the connected nodes together while preserving the full relationship label"
+      ]
+    },
+    {
+      "code": "composition/label-gap",
+      "severity": "error",
+      "message": "Label \"resuelve singletons\" has only 40px between \"di\" and \"root_widget\"; it needs at least 118px to stay beside its route — increase that clear gap or place the connected nodes on another readable row, preserving the label.",
+      "subject": {
+        "diagramType": "architecture",
+        "collection": "connections",
+        "id": "di-app",
+        "from": "di",
+        "to": "root_widget"
+      },
+      "evidence": {
+        "clearGapPx": 40,
+        "minimumGapPx": 118,
+        "labelWidthPx": 101.2,
+        "obstacles": [
+          "di",
+          "root_widget"
+        ]
+      },
+      "supportedFixes": [
+        "increase the clear gap between the connected nodes to at least 118px",
+        "reposition the connected nodes together while preserving the full relationship label"
+      ]
+    },
+    {
+      "code": "composition/label-gap",
+      "severity": "error",
+      "message": "Label \"home: _SplashGate\" has only 40px between \"root_widget\" and \"splash\"; it needs at least 108px to stay beside its route — increase that clear gap or place the connected nodes on another readable row, preserving the label.",
+      "subject": {
+        "diagramType": "architecture",
+        "collection": "connections",
+        "id": "app-splash",
+        "from": "root_widget",
+        "to": "splash"
+      },
+      "evidence": {
+        "clearGapPx": 40,
+        "minimumGapPx": 108,
+        "labelWidthPx": 91.6,
+        "obstacles": [
+          "root_widget",
+          "splash"
+        ]
+      },
+      "supportedFixes": [
+        "increase the clear gap between the connected nodes to at least 108px",
+        "reposition the connected nodes together while preserving the full relationship label"
+      ]
+    },
+    {
+      "code": "composition/label-gap",
+      "severity": "error",
+      "message": "Label \"datos listos\" has only 40px between \"splash\" and \"root_shell\"; it needs at least 84px to stay beside its route — increase that clear gap or place the connected nodes on another readable row, preserving the label.",
+      "subject": {
+        "diagramType": "architecture",
+        "collection": "connections",
+        "id": "splash-shell",
+        "from": "splash",
+        "to": "root_shell"
+      },
+      "evidence": {
+        "clearGapPx": 40,
+        "minimumGapPx": 84,
+        "labelWidthPx": 67.6,
+        "obstacles": [
+          "splash",
+          "root_shell"
+        ]
+      },
+      "supportedFixes": [
+        "increase the clear gap between the connected nodes to at least 84px",
+        "reposition the connected nodes together while preserving the full relationship label"
+      ]
+    },
+    {
+      "code": "composition/label-gap",
+      "severity": "error",
+      "message": "Label \"tap imagen\" has only 40px between \"gallery_page\" and \"fullscreen_page\"; it needs at least 74px to stay beside its route — increase that clear gap or place the connected nodes on another readable row, preserving the label.",
+      "subject": {
+        "diagramType": "architecture",
+        "collection": "connections",
+        "id": "gallery-full",
+        "from": "gallery_page",
+        "to": "fullscreen_page"
+      },
+      "evidence": {
+        "clearGapPx": 40,
+        "minimumGapPx": 74,
+        "labelWidthPx": 58,
+        "obstacles": [
+          "gallery_page",
+          "fullscreen_page"
+        ]
+      },
+      "supportedFixes": [
+        "increase the clear gap between the connected nodes to at least 74px",
+        "reposition the connected nodes together while preserving the full relationship label"
+      ]
+    },
+    {
+      "code": "composition/label-gap",
+      "severity": "error",
+      "message": "Label \"opera con\" has only 40px between \"usecases\" and \"domain\"; it needs at least 70px to stay beside its route — increase that clear gap or place the connected nodes on another readable row, preserving the label.",
+      "subject": {
+        "diagramType": "architecture",
+        "collection": "connections",
+        "id": "uc-domain",
+        "from": "usecases",
+        "to": "domain"
+      },
+      "evidence": {
+        "clearGapPx": 40,
+        "minimumGapPx": 70,
+        "labelWidthPx": 53.199999999999996,
+        "obstacles": [
+          "domain",
+          "usecases"
+        ]
+      },
+      "supportedFixes": [
+        "increase the clear gap between the connected nodes to at least 70px",
+        "reposition the connected nodes together while preserving the full relationship label"
+      ]
+    },
+    {
+      "code": "composition/label-gap",
+      "severity": "error",
+      "message": "Label \"vía contrato\" has only 40px between \"usecases\" and \"repo_impl\"; it needs at least 84px to stay beside its route — increase that clear gap or place the connected nodes on another readable row, preserving the label.",
+      "subject": {
+        "diagramType": "architecture",
+        "collection": "connections",
+        "id": "uc-repo",
+        "from": "usecases",
+        "to": "repo_impl"
+      },
+      "evidence": {
+        "clearGapPx": 40,
+        "minimumGapPx": 84,
+        "labelWidthPx": 67.6,
+        "obstacles": [
+          "usecases",
+          "repo_impl"
+        ]
+      },
+      "supportedFixes": [
+        "increase the clear gap between the connected nodes to at least 84px",
+        "reposition the connected nodes together while preserving the full relationship label"
+      ]
+    }
+  ],
+  "evidence": {
+    "receipt": "/home/calarcon/projects/inspiracion_sud/.archify/architecture-flutter-clean-arch-20261001-010000/inspiracion_sud.finalize.json",
+    "summaryReceipt": "/home/calarcon/projects/inspiracion_sud/.archify/architecture-flutter-clean-arch-20261001-010000/inspiracion_sud.finalize-summary.json"
+  },
+  "visualReview": "not-requested",
+  "failedStage": "validate",
+  "finishedAt": "2026-10-01T07:08:31.115Z",
+  "durationMs": 956,
+  "update": {
+    "status": "current",
+    "installedVersion": "3.0.1",
+    "availableVersion": "3.0.1",
+    "releaseNotes": null,
+    "checkedAt": "2026-10-01T07:05:33.247Z",
+    "source": "cache",
+    "noticeRequired": false,
+    "noticeText": null
+  }
+}

@@ -1,0 +1,11 @@
+Versión 1.0.0 — Lanzamiento inicial.
+
+• Imagen destacada del día con mensaje reflexivo
+• Galería con scroll infinito y 8 categorías
+• Visor con zoom de alta resolución
+• Compartir imágenes por WhatsApp, Telegram, correo y más
+• Favoritos persistentes y búsqueda por categoría
+• Tema claro y oscuro (Material 3)
+• Anuncios discretos (AdMob) y caché offline
+
+¡Gracias por instalar Inspiración SUD!

@@ -1,0 +1,94 @@
+{
+  "version": 2,
+  "lastUpdated": "2025-01-15T00:00:00Z",
+  "data": [
+    {
+      "id": "asset-fe",
+      "title": "La fe en Jesucristo",
+      "message": "Cuando ejercemos la fe en Él, encontramos fortaleza para superar cualquier prueba. La fe no es solo creer, sino actuar con la confianza de que guía nuestros pasos.",
+      "category": "fe",
+      "image": {
+        "url": "https://trivialm.elnodo.cc/normal/creerenlaexpiacion.jpg"
+      },
+      "scriptureReference": "Hebreos 11:1",
+      "publishedAt": "2025-01-01T00:00:00Z"
+    },
+    {
+      "id": "asset-esperanza",
+      "title": "La esperanza que no falla",
+      "message": "Jesucristo es la luz que nunca se apaga. En medio de la incertidumbre, encontramos paz y esperanza al seguir Su ejemplo.",
+      "category": "esperanza",
+      "image": {
+        "url": "https://trivialm.elnodo.cc/normal/acercarsemasadios.jpg"
+      },
+      "scriptureReference": "Juan 8:12",
+      "publishedAt": "2025-01-02T00:00:00Z"
+    },
+    {
+      "id": "asset-jesucristo",
+      "title": "Cristo, el centro de todo",
+      "message": "Todo lo bueno gira en torno a Él. Al centrar nuestra vida en Jesucristo, hallamos propósito, gozo y la guía del Espíritu Santo.",
+      "category": "jesucristo",
+      "image": {
+        "url": "https://trivialm.elnodo.cc/normal/navidad.jpg"
+      },
+      "scriptureReference": "3 Nefi 11:10-11",
+      "publishedAt": "2025-01-03T00:00:00Z"
+    },
+    {
+      "id": "asset-familia",
+      "title": "La familia es eterna",
+      "message": "Los lazos familiares pueden ser eternos cuando se sellan por el Espíritu. Fortalecer la familia es la mayor inversión que podemos hacer.",
+      "category": "familia",
+      "image": {
+        "url": "https://trivialm.elnodo.cc/normal/amables.jpg"
+      },
+      "scriptureReference": "Mosíah 2:21",
+      "publishedAt": "2025-01-04T00:00:00Z"
+    },
+    {
+      "id": "asset-oracion",
+      "title": "La oración constante",
+      "message": "La comunicación diaria con nuestro Padre Celestial nos fortalece. En la oración encontramos guía, consuelo y dirección para cada decisión.",
+      "category": "oracion",
+      "image": {
+        "url": "https://trivialm.elnodo.cc/normal/eneltemplopodemos.jpg"
+      },
+      "scriptureReference": "3 Nefi 18:19-20",
+      "publishedAt": "2025-01-05T00:00:00Z"
+    },
+    {
+      "id": "asset-escrituras",
+      "title": "El poder de las escrituras",
+      "message": "Las escrituras contienen la palabra de Dios. Estudiarlas con fervor nos acerca a Él y nos enseña Su voluntad para nuestra vida.",
+      "category": "escrituras",
+      "image": {
+        "url": "https://trivialm.elnodo.cc/normal/escrituras.jpg"
+      },
+      "scriptureReference": "2 Timoteo 3:16-17",
+      "publishedAt": "2025-01-06T00:00:00Z"
+    },
+    {
+      "id": "asset-servicio",
+      "title": "Servir es amar",
+      "message": "Cuando servimos a los demás, servimos a Cristo. El servicio desinteresado es una expresión pura del amor que Él nos enseñó.",
+      "category": "servicio",
+      "image": {
+        "url": "https://trivialm.elnodo.cc/normal/granservicio.jpg"
+      },
+      "scriptureReference": "Mosíah 2:17",
+      "publishedAt": "2025-01-07T00:00:00Z"
+    },
+    {
+      "id": "asset-templo",
+      "title": "La paz del templo",
+      "message": "En la casa del Señor encontramos descanso de las tormentas de la vida. El templo es un lugar de revelación, paz y promesas eternas.",
+      "category": "templo",
+      "image": {
+        "url": "https://trivialm.elnodo.cc/normal/templo_berna_suiza.jpg"
+      },
+      "scriptureReference": "Isaías 2:3",
+      "publishedAt": "2025-01-08T00:00:00Z"
+    }
+  ]
+}

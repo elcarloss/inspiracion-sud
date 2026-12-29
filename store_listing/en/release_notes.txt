@@ -1,0 +1,11 @@
+Version 1.0.0 — Initial release.
+
+• Featured image of the day with a thoughtful message
+• Gallery with infinite scroll and 8 categories
+• Full-screen viewer with high-resolution zoom
+• Share images via WhatsApp, Telegram, email, and more
+• Persistent favorites and category search
+• Light and dark theme (Material 3)
+• Discreet ads (AdMob) and offline cache
+
+Thanks for installing Inspiración SUD!

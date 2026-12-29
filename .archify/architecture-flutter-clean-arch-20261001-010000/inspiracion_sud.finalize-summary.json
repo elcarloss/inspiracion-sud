@@ -1,0 +1,343 @@
+{
+  "schemaVersion": 1,
+  "ok": false,
+  "command": "finalize",
+  "status": "fail",
+  "type": "architecture",
+  "quality": "showcase",
+  "specification": {
+    "path": "/home/calarcon/projects/inspiracion_sud/.archify/architecture-flutter-clean-arch-20261001-010000/candidate.json",
+    "sha256": "2a4917048d64579f09c19fd06a6ebe6e5b6bb4972a712c8eb5d47bb8d5ad3d93",
+    "bytes": 13249
+  },
+  "artifact": {
+    "path": "/home/calarcon/projects/inspiracion_sud/.archify/architecture-flutter-clean-arch-20261001-010000/inspiracion_sud.html"
+  },
+  "gates": {
+    "validate": "fail",
+    "deliver": "not-run",
+    "check": "not-run",
+    "browser-check": "not-run"
+  },
+  "failedStage": "validate",
+  "diagnostics": [
+    {
+      "code": "clean-flow/edge-through-node",
+      "severity": "error",
+      "message": "[clean-flow/edge-through-node] architecture connections[28] id \"remote-api\" \"remote_ds\" -> \"api_client\" crosses component \"models\" (unrelated to this relationship) on segment 1 [905, 830] -> [905, 670] (2px clearance) — adjust fromSide/toSide, set route/via, or move the component.",
+      "subject": {
+        "diagramType": "architecture",
+        "collection": "connections",
+        "index": 28,
+        "id": "remote-api",
+        "from": "remote_ds",
+        "to": "api_client"
+      },
+      "evidence": {
+        "obstacleKind": "component",
+        "obstacleId": "models",
+        "segmentIndex": 1,
+        "from": [
+          905,
+          830
+        ],
+        "to": [
+          905,
+          670
+        ],
+        "clearancePx": 2
+      },
+      "supportedFixes": [
+        "adjust fromSide/toSide, set route/via, or move the component"
+      ]
+    },
+    {
+      "code": "composition/ambiguous-corridor",
+      "severity": "error",
+      "message": "[composition/ambiguous-corridor] showcase architecture connections[27] id \"repo-asset\" \"repo_impl\" -> \"asset_ds\" shares a 24px corridor with connections[28] id \"remote-api\" \"remote_ds\" -> \"api_client\" at [656, 830] -> [680, 830] (segments 4 and 0; minimum 8px) — adjust route/via or fromSide/toSide so distinct connections do not visually merge.",
+      "subject": {
+        "diagramType": "architecture",
+        "collection": "connections",
+        "index": 27,
+        "id": "repo-asset",
+        "from": "repo_impl",
+        "to": "asset_ds"
+      },
+      "evidence": {
+        "otherRelationship": {
+          "diagramType": "architecture",
+          "collection": "connections",
+          "index": 28,
+          "id": "remote-api",
+          "from": "remote_ds",
+          "to": "api_client"
+        },
+        "overlapLengthPx": 24,
+        "minimumPx": 8,
+        "from": [
+          656,
+          830
+        ],
+        "to": [
+          680,
+          830
+        ],
+        "segmentIndex": 4,
+        "otherSegmentIndex": 0
+      },
+      "supportedFixes": [
+        "adjust route/via or fromSide/toSide so distinct connections do not visually merge"
+      ]
+    },
+    {
+      "code": "composition/label-route-clearance",
+      "severity": "error",
+      "message": "[composition/label-route-clearance] showcase architecture label \"setupDependencies()\" on connections[1] id \"bootstrap-di\" \"bootstrap\" -> \"di\" label \"setupDependencies()\" is 0px from connections[3] id \"bootstrap-app\" \"bootstrap\" -> \"root_widget\" label \"runApp\" segment 0 [200, 196] -> [224, 196] (label rect [169, 190, 101, 14]; minimum 4px) — adjust labelAt, labelDx, labelDy, or labelSegment; otherwise adjust the other relationship route/via/channel.",
+      "subject": {
+        "diagramType": "architecture",
+        "collection": "connections",
+        "index": 1,
+        "id": "bootstrap-di",
+        "from": "bootstrap",
+        "to": "di"
+      },
+      "evidence": {
+        "label": "setupDependencies()",
+        "otherRelationship": {
+          "diagramType": "architecture",
+          "collection": "connections",
+          "index": 3,
+          "id": "bootstrap-app",
+          "from": "bootstrap",
+          "to": "root_widget"
+        },
+        "segmentIndex": 0,
+        "clearancePx": 0,
+        "minimumPx": 4,
+        "labelRect": {
+          "relation": {
+            "id": "bootstrap-di",
+            "from": "bootstrap",
+            "to": "di",
+            "label": "setupDependencies()"
+          },
+          "relationIndex": 1,
+          "label": "setupDependencies()",
+          "x": 169.4,
+          "y": 190,
+          "width": 101.2,
+          "height": 14,
+          "lx": 220,
+          "ly": 200
+        },
+        "from": [
+          200,
+          196
+        ],
+        "to": [
+          224,
+          196
+        ]
+      },
+      "supportedFixes": [
+        "adjust labelAt, labelDx, labelDy, or labelSegment; otherwise adjust the other relationship route/via/channel"
+      ]
+    },
+    {
+      "code": "composition/label-gap",
+      "severity": "error",
+      "message": "Label \"setupDependencies()\" has only 40px between \"bootstrap\" and \"di\"; it needs at least 118px to stay beside its route — increase that clear gap or place the connected nodes on another readable row, preserving the label.",
+      "subject": {
+        "diagramType": "architecture",
+        "collection": "connections",
+        "id": "bootstrap-di",
+        "from": "bootstrap",
+        "to": "di"
+      },
+      "evidence": {
+        "clearGapPx": 40,
+        "minimumGapPx": 118,
+        "labelWidthPx": 101.2,
+        "obstacles": [
+          "bootstrap",
+          "di"
+        ]
+      },
+      "supportedFixes": [
+        "increase the clear gap between the connected nodes to at least 118px",
+        "reposition the connected nodes together while preserving the full relationship label"
+      ]
+    },
+    {
+      "code": "clean-flow/edge-through-node",
+      "severity": "error",
+      "message": "[clean-flow/edge-through-node] architecture connections[30] id \"local-prefs\" \"local_ds\" -> \"prefs\" crosses component \"models\" (unrelated to this relationship) on segment 1 [900, 830] -> [900, 677] (2px clearance) — adjust fromSide/toSide, set route/via, or move the component.",
+      "subject": {
+        "diagramType": "architecture",
+        "collection": "connections",
+        "index": 30,
+        "id": "local-prefs",
+        "from": "local_ds",
+        "to": "prefs"
+      },
+      "evidence": {
+        "obstacleKind": "component",
+        "obstacleId": "models",
+        "segmentIndex": 1,
+        "from": [
+          900,
+          830
+        ],
+        "to": [
+          900,
+          677
+        ],
+        "clearancePx": 2
+      },
+      "supportedFixes": [
+        "adjust fromSide/toSide, set route/via, or move the component"
+      ]
+    },
+    {
+      "code": "clean-flow/edge-through-node",
+      "severity": "error",
+      "message": "[clean-flow/edge-through-node] architecture connections[35] id \"gallery-img\" \"gallery_page\" -> \"image_cache\" crosses component \"fullscreen_page\" (unrelated to this relationship) on segment 0 [630, 364] -> [1110, 364] (2px clearance) — adjust fromSide/toSide, set route/via, or move the component.",
+      "subject": {
+        "diagramType": "architecture",
+        "collection": "connections",
+        "index": 35,
+        "id": "gallery-img",
+        "from": "gallery_page",
+        "to": "image_cache"
+      },
+      "evidence": {
+        "obstacleKind": "component",
+        "obstacleId": "fullscreen_page",
+        "segmentIndex": 0,
+        "from": [
+          630,
+          364
+        ],
+        "to": [
+          1110,
+          364
+        ],
+        "clearancePx": 2
+      },
+      "supportedFixes": [
+        "adjust fromSide/toSide, set route/via, or move the component"
+      ]
+    },
+    {
+      "code": "clean-flow/edge-through-node",
+      "severity": "error",
+      "message": "[clean-flow/edge-through-node] architecture connections[40] id \"banner-page\" \"banner_widget\" -> \"gallery_page\" crosses component \"fullscreen_page\" (unrelated to this relationship) on segment 2 [1005, 350] -> [630, 350] (2px clearance) — adjust fromSide/toSide, set route/via, or move the component.",
+      "subject": {
+        "diagramType": "architecture",
+        "collection": "connections",
+        "index": 40,
+        "id": "banner-page",
+        "from": "banner_widget",
+        "to": "gallery_page"
+      },
+      "evidence": {
+        "obstacleKind": "component",
+        "obstacleId": "fullscreen_page",
+        "segmentIndex": 2,
+        "from": [
+          1005,
+          350
+        ],
+        "to": [
+          630,
+          350
+        ],
+        "clearancePx": 2
+      },
+      "supportedFixes": [
+        "adjust fromSide/toSide, set route/via, or move the component"
+      ]
+    },
+    {
+      "code": "composition/label-route-clearance",
+      "severity": "error",
+      "message": "[composition/label-route-clearance] showcase architecture label \"resuelve singletons\" on connections[4] id \"di-app\" \"di\" -> \"root_widget\" label \"resuelve singletons\" is 0px from connections[3] id \"bootstrap-app\" \"bootstrap\" -> \"root_widget\" label \"runApp\" segment 3 [416, 177] -> [416, 203] (label rect [369, 197, 101, 14]; minimum 4px) — adjust labelAt, labelDx, labelDy, or labelSegment; otherwise adjust the other relationship route/via/channel.",
+      "subject": {
+        "diagramType": "architecture",
+        "collection": "connections",
+        "index": 4,
+        "id": "di-app",
+        "from": "di",
+        "to": "root_widget"
+      },
+      "evidence": {
+        "label": "resuelve singletons",
+        "otherRelationship": {
+          "diagramType": "architecture",
+          "collection": "connections",
+          "index": 3,
+          "id": "bootstrap-app",
+          "from": "bootstrap",
+          "to": "root_widget"
+        },
+        "segmentIndex": 3,
+        "clearancePx": 0,
+        "minimumPx": 4,
+        "labelRect": {
+          "relation": {
+            "id": "di-app",
+            "from": "di",
+            "to": "root_widget",
+            "label": "resuelve singletons"
+          },
+          "relationIndex": 4,
+          "label": "resuelve singletons",
+          "x": 369.4,
+          "y": 197,
+          "width": 101.2,
+          "height": 14,
+          "lx": 420,
+          "ly": 207
+        },
+        "from": [
+          416,
+          177
+        ],
+        "to": [
+          416,
+          203
+        ]
+      },
+      "supportedFixes": [
+        "adjust labelAt, labelDx, labelDy, or labelSegment; otherwise adjust the other relationship route/via/channel"
+      ]
+    }
+  ],
+  "diagnosticSummary": {
+    "total": 41,
+    "shown": 8,
+    "truncated": true
+  },
+  "evidence": {
+    "receipt": "/home/calarcon/projects/inspiracion_sud/.archify/architecture-flutter-clean-arch-20261001-010000/inspiracion_sud.finalize.json",
+    "summaryReceipt": "/home/calarcon/projects/inspiracion_sud/.archify/architecture-flutter-clean-arch-20261001-010000/inspiracion_sud.finalize-summary.json"
+  },
+  "update": {
+    "status": "current",
+    "installedVersion": "3.0.1",
+    "availableVersion": "3.0.1",
+    "releaseNotes": null,
+    "checkedAt": "2026-10-01T07:05:33.247Z",
+    "source": "cache",
+    "noticeRequired": false,
+    "noticeText": null
+  },
+  "visualReview": "not-requested",
+  "durationMs": 956,
+  "nextAction": {
+    "action": "edit-in-place",
+    "candidate": "/home/calarcon/projects/inspiracion_sud/.archify/architecture-flutter-clean-arch-20261001-010000/candidate.json",
+    "constraint": "Preserve all semantics and user-fixed geometry. Use references/architecture-layout-repair.md to choose a local repair or connected-scene reflow; edit the existing candidate.",
+    "then": "finalize-once"
+  }
+}

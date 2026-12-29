@@ -1,0 +1,8 @@
+{
+  "schemaVersion": 1,
+  "command": "deliver",
+  "status": "pending",
+  "receiptId": "78fa2e12-0f79-4182-b2bb-31df8fd6a4d7",
+  "input": "/home/calarcon/projects/inspiracion_sud/.archify/architecture-flutter-clean-arch-20261001-010000/candidate.json",
+  "output": "/home/calarcon/projects/inspiracion_sud/.archify/architecture-flutter-clean-arch-20261001-010000/inspiracion_sud.html"
+}

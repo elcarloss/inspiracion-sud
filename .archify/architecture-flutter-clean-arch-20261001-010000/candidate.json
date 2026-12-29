@@ -1,0 +1,365 @@
+{
+  "schema_version": 1,
+  "diagram_type": "architecture",
+  "meta": {
+    "title": "Inspiración SUD — Arquitectura Clean (Flutter)",
+    "subtitle": "App móvil con inspiración SUD: capas presentación / dominio / datos y servicios transversales (AdMob, l10n).",
+    "output": "inspiracion_sud.html",
+    "quality_profile": "showcase",
+    "legend": { "mode": "auto" }
+  },
+  "components": [
+    {
+      "id": "user",
+      "type": "external",
+      "label": "Usuario móvil",
+      "sublabel": "Android / iOS",
+      "pos": [40, 40], "size": [160, 60]
+    },
+    {
+      "id": "content_server",
+      "type": "cloud",
+      "label": "Servidor de contenido",
+      "sublabel": "trivialm.elnodo.cc",
+      "pos": [1200, 40], "size": [200, 70],
+      "tag": "inspirations.json + /normal/*.webp"
+    },
+    {
+      "id": "admob",
+      "type": "cloud",
+      "label": "Google AdMob",
+      "sublabel": "Banner + Interstitial",
+      "pos": [1430, 40], "size": [190, 60]
+    },
+    {
+      "id": "stores",
+      "type": "external",
+      "label": "Play / App Store",
+      "sublabel": "Calificar app",
+      "pos": [1650, 40], "size": [150, 60]
+    },
+    {
+      "id": "bootstrap",
+      "type": "backend",
+      "label": "Bootstrap (main)",
+      "sublabel": "runZonedGuarded",
+      "pos": [40, 180], "size": [160, 60]
+    },
+    {
+      "id": "di",
+      "type": "backend",
+      "label": "GetIt (DI)",
+      "sublabel": "Service locator",
+      "pos": [240, 180], "size": [160, 60]
+    },
+    {
+      "id": "root_widget",
+      "type": "frontend",
+      "label": "InspiracionSudApp",
+      "sublabel": "MaterialApp M3",
+      "pos": [440, 180], "size": [180, 60]
+    },
+    {
+      "id": "splash",
+      "type": "frontend",
+      "label": "SplashGate",
+      "sublabel": "min 1.5 s + datos",
+      "pos": [660, 180], "size": [170, 60]
+    },
+    {
+      "id": "root_shell",
+      "type": "frontend",
+      "label": "RootShell",
+      "sublabel": "NavigationBar",
+      "pos": [870, 180], "size": [160, 60]
+    },
+    {
+      "id": "search_page",
+      "type": "frontend",
+      "label": "SearchPage",
+      "sublabel": "Búsqueda + categoría",
+      "pos": [40, 320], "size": [160, 60]
+    },
+    {
+      "id": "home_page",
+      "type": "frontend",
+      "label": "HomePage",
+      "sublabel": "Imagen por categoría",
+      "pos": [240, 320], "size": [170, 60]
+    },
+    {
+      "id": "gallery_page",
+      "type": "frontend",
+      "label": "GalleryPage",
+      "sublabel": "Scroll infinito + banner",
+      "pos": [450, 320], "size": [180, 60]
+    },
+    {
+      "id": "fullscreen_page",
+      "type": "frontend",
+      "label": "FullscreenImagePage",
+      "sublabel": "Zoom + compartir",
+      "pos": [670, 320], "size": [190, 60]
+    },
+    {
+      "id": "favorites_page",
+      "type": "frontend",
+      "label": "FavoritesPage",
+      "sublabel": "Lista persistida",
+      "pos": [900, 320], "size": [170, 60]
+    },
+    {
+      "id": "settings_page",
+      "type": "frontend",
+      "label": "SettingsPage",
+      "sublabel": "Compartir / Privacidad",
+      "pos": [1110, 320], "size": [180, 60]
+    },
+    {
+      "id": "gallery_bloc",
+      "type": "backend",
+      "label": "GalleryBloc",
+      "sublabel": "Estado galería",
+      "pos": [240, 480], "size": [150, 60]
+    },
+    {
+      "id": "favorites_bloc",
+      "type": "backend",
+      "label": "FavoritesBloc",
+      "sublabel": "Estado favoritos",
+      "pos": [430, 480], "size": [150, 60]
+    },
+    {
+      "id": "theme_cubit",
+      "type": "backend",
+      "label": "ThemeCubit",
+      "sublabel": "Claro / Oscuro",
+      "pos": [620, 480], "size": [140, 60]
+    },
+    {
+      "id": "settings_cubit",
+      "type": "backend",
+      "label": "SettingsCubit",
+      "sublabel": "Pestaña activa",
+      "pos": [800, 480], "size": [150, 60]
+    },
+    {
+      "id": "ad_manager",
+      "type": "backend",
+      "label": "AdManager",
+      "sublabel": "AdMob wrapper",
+      "pos": [990, 480], "size": [150, 60]
+    },
+    {
+      "id": "l10n",
+      "type": "backend",
+      "label": "l10n (ES / EN)",
+      "sublabel": "ARB + gen-l10n",
+      "pos": [1180, 480], "size": [160, 60]
+    },
+    {
+      "id": "banner_widget",
+      "type": "frontend",
+      "label": "BannerAdWidget",
+      "sublabel": "AdWidget + lifecycle",
+      "pos": [1380, 480], "size": [170, 60]
+    },
+    {
+      "id": "image_cache",
+      "type": "cloud",
+      "label": "CachedNetworkImage",
+      "sublabel": "MemCache + disco",
+      "pos": [1590, 480], "size": [180, 60]
+    },
+    {
+      "id": "domain",
+      "type": "backend",
+      "label": "Entidades de dominio",
+      "sublabel": "Inspiration + Filter",
+      "pos": [40, 640], "size": [180, 60],
+      "tag": "domain/"
+    },
+    {
+      "id": "usecases",
+      "type": "backend",
+      "label": "Casos de uso",
+      "sublabel": "Get / Featured / Search / Toggle",
+      "pos": [260, 640], "size": [190, 60]
+    },
+    {
+      "id": "repo_impl",
+      "type": "backend",
+      "label": "InspirationRepositoryImpl",
+      "sublabel": "Merge remoto + local + assets",
+      "pos": [490, 640], "size": [220, 60],
+      "tag": "Caché en memoria"
+    },
+    {
+      "id": "models",
+      "type": "database",
+      "label": "InspirationModel",
+      "sublabel": "DTO fromJson/toJson",
+      "pos": [750, 640], "size": [180, 60]
+    },
+    {
+      "id": "share_helper",
+      "type": "backend",
+      "label": "ShareHelper",
+      "sublabel": "PNG card + URL",
+      "pos": [970, 640], "size": [160, 60]
+    },
+    {
+      "id": "share_file_cache",
+      "type": "backend",
+      "label": "ShareFileCache",
+      "sublabel": "Temp image dir",
+      "pos": [1170, 640], "size": [160, 60]
+    },
+    {
+      "id": "prefs",
+      "type": "database",
+      "label": "PreferencesStorage",
+      "sublabel": "SharedPreferences",
+      "pos": [1370, 640], "size": [180, 60]
+    },
+    {
+      "id": "api_client",
+      "type": "backend",
+      "label": "ApiClient (HTTP)",
+      "sublabel": "package http",
+      "pos": [1590, 640], "size": [170, 60]
+    },
+    {
+      "id": "remote_ds",
+      "type": "backend",
+      "label": "InspirationRemoteDS",
+      "sublabel": "JSON servidor",
+      "pos": [40, 800], "size": [180, 60]
+    },
+    {
+      "id": "local_ds",
+      "type": "backend",
+      "label": "InspirationLocalDS",
+      "sublabel": "Caché JSON",
+      "pos": [260, 800], "size": [170, 60]
+    },
+    {
+      "id": "fav_ds",
+      "type": "backend",
+      "label": "FavoritesLocalDS",
+      "sublabel": "Set<String> ids",
+      "pos": [470, 800], "size": [170, 60]
+    },
+    {
+      "id": "asset_ds",
+      "type": "backend",
+      "label": "InspirationAssetDS",
+      "sublabel": "Sample JSON (fallback)",
+      "pos": [680, 800], "size": [190, 60]
+    }
+  ],
+  "boundaries": [
+    {
+      "kind": "region",
+      "label": "App Flutter (Inspiración SUD)",
+      "wraps": [
+        "bootstrap", "di", "root_widget", "splash", "root_shell",
+        "search_page", "home_page", "gallery_page", "fullscreen_page",
+        "favorites_page", "settings_page",
+        "gallery_bloc", "favorites_bloc", "theme_cubit", "settings_cubit",
+        "ad_manager", "l10n", "banner_widget", "image_cache",
+        "domain", "usecases", "repo_impl", "models",
+        "share_helper", "share_file_cache", "prefs", "api_client",
+        "remote_ds", "local_ds", "fav_ds", "asset_ds"
+      ],
+      "pad": 40
+    }
+  ],
+  "connections": [
+    { "id": "user-launch", "from": "user", "to": "bootstrap", "label": "abre la app", "variant": "emphasis" },
+    { "id": "bootstrap-di", "from": "bootstrap", "to": "di", "label": "setupDependencies()" },
+    { "id": "bootstrap-ad", "from": "bootstrap", "to": "ad_manager", "label": "initialize + preload" },
+    { "id": "bootstrap-app", "from": "bootstrap", "to": "root_widget", "label": "runApp" },
+    { "id": "di-app", "from": "di", "to": "root_widget", "label": "resuelve singletons" },
+    { "id": "app-splash", "from": "root_widget", "to": "splash", "label": "home: _SplashGate" },
+    { "id": "app-bloc", "from": "root_widget", "to": "gallery_bloc", "label": "BlocProvider" },
+    { "id": "app-favbloc", "from": "root_widget", "to": "favorites_bloc", "label": "BlocProvider" },
+    { "id": "app-theme", "from": "root_widget", "to": "theme_cubit", "label": "BlocProvider" },
+    { "id": "app-l10n", "from": "root_widget", "to": "l10n", "label": "localizations" },
+    { "id": "splash-shell", "from": "splash", "to": "root_shell", "label": "datos listos" },
+    { "id": "shell-search", "from": "root_shell", "to": "search_page", "label": "abrir" },
+    { "id": "shell-home", "from": "root_shell", "to": "home_page", "label": "tab Inicio" },
+    { "id": "shell-gallery", "from": "root_shell", "to": "gallery_page", "label": "tab Galería" },
+    { "id": "shell-fav", "from": "root_shell", "to": "favorites_page", "label": "tab Favoritos" },
+    { "id": "shell-settings", "from": "root_shell", "to": "settings_page", "label": "tab Ajustes" },
+    { "id": "gallery-full", "from": "gallery_page", "to": "fullscreen_page", "label": "tap imagen" },
+    { "id": "home-bloc", "from": "home_page", "to": "gallery_bloc", "label": "byCategory" },
+    { "id": "gallery-bloc", "from": "gallery_page", "to": "gallery_bloc", "label": "items + paginación" },
+    { "id": "fav-bloc", "from": "favorites_page", "to": "favorites_bloc", "label": "favoritos" },
+    { "id": "gallery-usecase", "from": "gallery_bloc", "to": "usecases", "label": "Get / Search" },
+    { "id": "fav-usecase", "from": "favorites_bloc", "to": "usecases", "label": "Toggle / GetFavorites" },
+    { "id": "uc-domain", "from": "usecases", "to": "domain", "label": "opera con" },
+    { "id": "uc-repo", "from": "usecases", "to": "repo_impl", "label": "vía contrato" },
+    { "id": "repo-remote", "from": "repo_impl", "to": "remote_ds", "label": "fetchAll" },
+    { "id": "repo-local", "from": "repo_impl", "to": "local_ds", "label": "readCache / write" },
+    { "id": "repo-fav", "from": "repo_impl", "to": "fav_ds", "label": "toggleFav" },
+    { "id": "repo-asset", "from": "repo_impl", "to": "asset_ds", "label": "fallback" },
+    { "id": "remote-api", "from": "remote_ds", "to": "api_client", "label": "getInspirations" },
+    { "id": "api-server", "from": "api_client", "to": "content_server", "label": "GET inspirations.json", "variant": "emphasis" },
+    { "id": "local-prefs", "from": "local_ds", "to": "prefs", "label": "JSON cacheado" },
+    { "id": "fav-prefs", "from": "fav_ds", "to": "prefs", "label": "ids favoritos" },
+    { "id": "model-remote", "from": "models", "to": "remote_ds", "label": "fromJson" },
+    { "id": "model-local", "from": "models", "to": "local_ds", "label": "fromJson / toJson" },
+    { "id": "model-asset", "from": "models", "to": "asset_ds", "label": "fromJson" },
+    { "id": "gallery-img", "from": "gallery_page", "to": "image_cache", "label": "CachedNetworkImage" },
+    { "id": "img-server", "from": "image_cache", "to": "content_server", "label": "/normal/*.webp", "variant": "dashed" },
+    { "id": "fullscreen-img", "from": "fullscreen_page", "to": "image_cache", "label": "photo_view zoom" },
+    { "id": "fullscreen-share", "from": "fullscreen_page", "to": "share_helper", "label": "compartir" },
+    { "id": "ad-banner", "from": "ad_manager", "to": "banner_widget", "label": "createBanner" },
+    { "id": "banner-page", "from": "banner_widget", "to": "gallery_page", "label": "embed" },
+    { "id": "ad-sdk", "from": "ad_manager", "to": "admob", "label": "MobileAds.initialize", "variant": "security" },
+    { "id": "settings-share", "from": "settings_page", "to": "share_helper", "label": "compartir app" },
+    { "id": "settings-stores", "from": "settings_page", "to": "stores", "label": "calificar", "variant": "dashed" },
+    { "id": "share-stores", "from": "share_helper", "to": "stores", "label": "URL tienda", "variant": "dashed" },
+    { "id": "share-file", "from": "share_helper", "to": "share_file_cache", "label": "lee temp" },
+    { "id": "theme-prefs", "from": "theme_cubit", "to": "prefs", "label": "theme_mode" }
+  ],
+  "cards": [
+    {
+      "dot": "cyan",
+      "title": "Bootstrap",
+      "items": [
+        "main.dart garantiza dependencias y AdMob antes de runApp",
+        "GetIt (sl) configura datasources, repo, usecases y BLoCs",
+        "SplashGate coordina splash mínimo 1.5 s con datos cargados"
+      ]
+    },
+    {
+      "dot": "emerald",
+      "title": "Clean Architecture",
+      "items": [
+        "Presentación solo conoce contratos de dominio",
+        "Repositorio combina red + caché local + assets (fallback)",
+        "Filtros y paginación operan sobre caché en memoria (síncronos)"
+      ]
+    },
+    {
+      "dot": "violet",
+      "title": "Servicios transversales",
+      "items": [
+        "AdManager centraliza AdMob banner / interstitial",
+        "ShareHelper compone PNG card + fallback en cascada",
+        "l10n (ES / EN) + ThemeCubit M3 + CachedNetworkImage"
+      ]
+    },
+    {
+      "dot": "amber",
+      "title": "Infraestructura externa",
+      "items": [
+        "Servidor trivialm.elnodo.cc sirve JSON + /normal/*.webp",
+        "Google AdMob para monetización",
+        "Play / App Store para calificar la app"
+      ]
+    }
+  ]
+}
